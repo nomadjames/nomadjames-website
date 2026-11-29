@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stories": [
     {
-      "title": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
-      "source": "STAT",
-      "url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
-      "synopsis": "In Alaska, a small network of hospitals has used the same AI software since 2023 to spot dangerous brain clots and get stroke patients to the right care faster. In one patient's case, the article says that without the AI assist it would have taken at least an extra hour. Some Alaskan stroke doctors are optimistic about what it means for rural patients.",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/11/261120_STATNEWS_-100-1024x576.jpg",
-      "category": "Medicine",
-      "emoji": "🧠"
-    },
-    {
-      "title": "Access Granted — The Next Curb Cut? AI and the Future of Accessibility",
-      "source": "Charleston Hub",
-      "url": "https://www.charleston-hub.com/2026/11/access-granted-the-next-curb-cut-ai-and-the-future-of-accessibility/",
-      "synopsis": "At the 2026 Accessible Ohio Conference, presenters showed how AI-powered captioning, image descriptions, note-taking and visual assistance are opening up new ways to take part in daily life. Speakers, including a presenter who is blind, focused on tools people already use today, such as Seeing AI and Aira for interpreting printed information and Voxally for helping Deaf creators make sign-language videos accessible. The big idea: AI could become the next curb cut, a small change that helps everyone.",
+      "title": "Smartphone app uses AI to identify illegal wildlife products",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-11-smartphone-app-ai-illegal-wildlife.html",
+      "synopsis": "Researchers at the University of Helsinki trained AI models on nearly 40,000 images of wildlife products, including items like elephant ivory, to help spot illegal goods. The study, published in Conservation Biology, shows how conservation scientists, machine learning researchers and groups like IFAW can work together. The AI is meant to support experts, not replace them, which is a hopeful step for protecting threatened species.",
       "image": null,
-      "category": "Accessibility",
-      "emoji": "♿"
+      "category": "Environment",
+      "emoji": "🐘"
     },
     {
-      "title": "AI can transform how schools operate, teachers teach and students learn",
-      "source": "Consultancy-ME",
-      "url": "https://www.consultancy-me.com/news/15018/ai-can-transform-how-schools-operate-teachers-teach-and-students-learn",
-      "synopsis": "A new report says AI-powered learning tools could tailor lessons to each student's abilities and pace, help teachers be more productive, and widen access to affordable, high-quality schooling across the Gulf. It points to a World Bank study in Nigeria where six weeks of AI-assisted tutoring produced learning gains equal to 1.5 to two years of conventional schooling. The report adds that schools will need to rethink teaching and assessment to make the most of it.",
-      "image": "https://www.consultancy-me.com/illustrations/news/spotlight/2026-11-27-091045748-AI_can_transform_how_schools_operate__teachers_teach_and_students_learn.jpg?webp",
-      "category": "Education",
-      "emoji": "📚"
+      "title": "5 novel ways artificial intelligence can save your life",
+      "source": "Richard van Hooijdonk",
+      "url": "https://blog.richardvanhooijdonk.com/en/5-novel-ways-artificial-intelligence-can-save-your-life/",
+      "synopsis": "This article rounds up five real examples of AI helping to keep people safe. They include a system that spots rip currents on beaches, an AI helpline that identifies callers at risk, and drones that find missing people. It also covers a wearable that warns of dangerous bleeding during childbirth and AI drones that detect landmines in Ukraine. In Galicia, one search drone tool has already been used in 11 search and rescue missions.",
+      "image": "https://blog.richardvanhooijdonk.com/wp-content/uploads/2024/03/Rvh389-2-1536x1024.jpg",
+      "category": "Safety",
+      "emoji": "🛟"
+    },
+    {
+      "title": "98 per cent of scientists expect AI to accelerate scientific discoveries, OpenAI study finds",
+      "source": "The Tribune (India)",
+      "url": "https://www.tribuneindia.com/news/business/98-per-cent-of-scientists-expect-ai-to-accelerate-scientific-discoveries-openai-study-finds",
+      "synopsis": "In a survey reported by ANI, 98 per cent of scientists said they expect AI to speed up discoveries in their fields. More than one in five believe a discovery that would normally take 10 years could happen within three. Researchers also estimated that AI lets them finish tasks at the same quality in nearly half the time. Human judgement stays central, since scientists asked for checks or revisions after around 32 per cent of AI responses.",
+      "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTI5ZGFhMDEwLWUyMmYtMTFmMS1hYTg1LTE1YmZkNzI5NzYyMi5qcGc=",
+      "category": "Science",
+      "emoji": "🔬"
     }
   ]
 }
