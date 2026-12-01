@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "stories": [
+    {
+     "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
+     "synopsis": "Researchers at the University of Deusto, working with Kernet and Fundación Miranda, have built a working prototype that uses light and AI to spot allergens in food. It can detect lipid transfer proteins, including peach and peanut allergens that can trigger severe reactions, without destroying the sample or sending it to a lab. That could make checking food faster and more affordable for people living with allergies.",
+     "image": null,
+     "category": "Safety",
+     "emoji": "🥜"
+    },
+    {
+     "title": "AI Drainage Stations Pump Before Floods Hit Korean Farms",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/economy/2026/11/26/ai-drainage-stations-pump-before-floods-hit-korean-farms",
+     "synopsis": "Korea's Rural Community Corporation is adding AI to farm drainage stations so they can get ahead of heavy downpours instead of reacting after water has risen. The system predicts water level changes one to six hours ahead, and a staff member checks the forecast against real conditions before deciding whether to run the pumps. It's already in use at 70 stations, with plans to expand to all of them in stages starting next year.",
+     "image": "https://wimg.sedaily.com/news/cms/2026/11/26/news-p.v1.20261126.d4cd71ab795f4ea2ae0876efb7a80a00_P1.jpg",
+     "category": "Environment",
+     "emoji": "🌾"
+    },
+    {
+     "title": "AI can predict a patient's risk of death simply by looking at a photograph",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
+     "synopsis": "Researchers trained an AI model on patient photographs to estimate the risk of dying within one day, one week and one month, then compared its predictions with what actually happened. The team says the model appears able to identify patients that current systems fail to detect. It was particularly effective at picking up signs of conditions such as heart disease, COPD, diabetes and chronic kidney disease, which could help doctors notice who needs attention sooner.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🩺"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "stories": [
     {
