@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "stories": [
     {
-      "title": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
-      "synopsis": "Researchers at the University of Deusto, working with Kernet and Fundación Miranda, have built a working prototype that uses light and AI to spot allergens in food. It can detect lipid transfer proteins, including peach and peanut allergens that can trigger severe reactions, without destroying the sample or sending it to a lab. That could make checking food faster and more affordable for people living with allergies.",
-      "image": null,
-      "category": "Safety",
-      "emoji": "🥜"
-    },
-    {
-      "title": "AI Drainage Stations Pump Before Floods Hit Korean Farms",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/economy/2026/11/26/ai-drainage-stations-pump-before-floods-hit-korean-farms",
-      "synopsis": "Korea's Rural Community Corporation is adding AI to farm drainage stations so they can get ahead of heavy downpours instead of reacting after water has risen. The system predicts water level changes one to six hours ahead, and a staff member checks the forecast against real conditions before deciding whether to run the pumps. It's already in use at 70 stations, with plans to expand to all of them in stages starting next year.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/11/26/news-p.v1.20261126.d4cd71ab795f4ea2ae0876efb7a80a00_P1.jpg",
-      "category": "Environment",
-      "emoji": "🌾"
-    },
-    {
-      "title": "AI can predict a patient's risk of death simply by looking at a photograph",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-11-ai-patient-death-simply.html",
-      "synopsis": "Researchers trained an AI model on patient photographs to estimate the risk of dying within one day, one week and one month, then compared its predictions with what actually happened. The team says the model appears able to identify patients that current systems fail to detect. It was particularly effective at picking up signs of conditions such as heart disease, COPD, diabetes and chronic kidney disease, which could help doctors notice who needs attention sooner.",
-      "image": null,
+      "title": "Google gave every cancer lab a free AI tool called CellGemma that runs on one PC",
+      "source": "Khanlist (syndicating India Today)",
+      "url": "https://khanlist.com/story/google-gave-every-cancer-lab-a-free-ai-tool-called-97dc2344",
+      "synopsis": "Google DeepMind has unveiled CellGemma, an open AI model that lets cancer researchers test thousands of potential treatments on a computer before any physical experiment begins. Making medicines usually means slow, one-by-one trial and error in the lab, so this virtual head start could help scientists focus on the most promising ideas. The tool is designed to run on a single computer, putting it within reach of many labs.",
+      "image": "https://khanlist.com/api/share-card/story/google-gave-every-cancer-lab-a-free-ai-tool-called-97dc2344.png",
       "category": "Medicine",
-      "emoji": "🩺"
+      "emoji": "🧬"
+    },
+    {
+      "title": "AI nearly quadruples promising crystal designs for electronics on same computing budget",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
+      "synopsis": "Researchers at EPFL have taught an AI materials designer, called MatInvent, to learn from feedback so it can dream up far more promising crystal structures without needing more computing power. Structures that perform well earn rewards, and the AI uses that feedback to improve its next round of designs. The team compared it with Microsoft's MatterGen and reported in Nature Machine Intelligence that the approach finds many more useful candidates for things like better electronics and stronger magnets.",
+      "image": null,
+      "category": "Science",
+      "emoji": "💎"
+    },
+    {
+      "title": "Amazon launches Discovery Labs to find new materials faster",
+      "source": "Amazon (About Amazon)",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+      "synopsis": "Amazon is teaming up with Lila Sciences to use AI and robotic labs in a hunt for better coolants, lower-emission fuels and recyclable packaging. In this loop, the AI suggests the most useful next experiment, a robotic lab runs it, and the result tells the AI what to try next. Amazon says it is committing up to $100 million and plans to let other companies speed up their own research the same way.",
+      "image": "https://assets.aboutamazon.com/dims4/default/b99c436/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F54%2Fd5%2F256afb89468085a1a9873f1a0735%2Famazon-lila-hero-1-amazon-news.jpeg",
+      "category": "Environment",
+      "emoji": "♻️"
     }
   ]
 }
