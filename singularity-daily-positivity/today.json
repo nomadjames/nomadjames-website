@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stories": [
     {
-      "title": "Google gave every cancer lab a free AI tool called CellGemma that runs on one PC",
-      "source": "Khanlist (syndicating India Today)",
-      "url": "https://khanlist.com/story/google-gave-every-cancer-lab-a-free-ai-tool-called-97dc2344",
-      "synopsis": "Google DeepMind has unveiled CellGemma, an open AI model that lets cancer researchers test thousands of potential treatments on a computer before any physical experiment begins. Making medicines usually means slow, one-by-one trial and error in the lab, so this virtual head start could help scientists focus on the most promising ideas. The tool is designed to run on a single computer, putting it within reach of many labs.",
-      "image": "https://khanlist.com/api/share-card/story/google-gave-every-cancer-lab-a-free-ai-tool-called-97dc2344.png",
+      "title": "A Decade Ahead: AI Heart Attack Predictor gets NHS Approval",
+      "source": "DESIblitz",
+      "url": "https://www.desiblitz.com/content/a-decade-ahead-ai-heart-attack-predictor-gets-nhs-approval",
+      "synopsis": "An AI tool called CaRi-Heart has been approved for NHS use in England, and it reads heart CT scans to spot hidden signs of inflammation around the coronary arteries. It helps doctors find chest-pain patients at higher risk who might otherwise be missed. Oxford research suggests that for every 5,000 scans analysed it could mean 129 fewer cardiac deaths and 96 fewer heart attacks.",
+      "image": "https://www.desiblitz.com/wp-content/uploads/2026/12/Untitled20design.png",
       "category": "Medicine",
-      "emoji": "🧬"
+      "emoji": "❤️"
     },
     {
-      "title": "AI nearly quadruples promising crystal designs for electronics on same computing budget",
+      "title": "Access Granted",
+      "source": "UT News (The University of Texas at Austin)",
+      "url": "https://news.utexas.edu/2026/12/02/access-granted/",
+      "synopsis": "At the University of Texas at Austin, a graduate researcher's AI workflow is being scaled into a tool called Clearday. In one example, the program described a figure he had read past for years without ever really taking it in. The team hopes it could one day serve every student and faculty member at UT, and even people beyond it.",
+      "image": "https://news.utexas.edu/wp-content/uploads/jaxsen-day-headshot.jpeg",
+      "category": "Accessibility",
+      "emoji": "♿"
+    },
+    {
+      "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
       "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
-      "synopsis": "Researchers at EPFL have taught an AI materials designer, called MatInvent, to learn from feedback so it can dream up far more promising crystal structures without needing more computing power. Structures that perform well earn rewards, and the AI uses that feedback to improve its next round of designs. The team compared it with Microsoft's MatterGen and reported in Nature Machine Intelligence that the approach finds many more useful candidates for things like better electronics and stronger magnets.",
+      "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html",
+      "synopsis": "A study in Trends in Ecology & Evolution suggests using AI ethically to support nature's own regrowth rather than trying to design nature. The authors combine human judgment, the natural intelligence of ecosystems, and AI that can make restoration more precise and adaptive. AI could help people tailor forest recovery to local conditions and adjust it over time.",
       "image": null,
-      "category": "Science",
-      "emoji": "💎"
-    },
-    {
-      "title": "Amazon launches Discovery Labs to find new materials faster",
-      "source": "Amazon (About Amazon)",
-      "url": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
-      "synopsis": "Amazon is teaming up with Lila Sciences to use AI and robotic labs in a hunt for better coolants, lower-emission fuels and recyclable packaging. In this loop, the AI suggests the most useful next experiment, a robotic lab runs it, and the result tells the AI what to try next. Amazon says it is committing up to $100 million and plans to let other companies speed up their own research the same way.",
-      "image": "https://assets.aboutamazon.com/dims4/default/b99c436/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F54%2Fd5%2F256afb89468085a1a9873f1a0735%2Famazon-lila-hero-1-amazon-news.jpeg",
       "category": "Environment",
-      "emoji": "♻️"
+      "emoji": "🌳"
     }
   ]
 }

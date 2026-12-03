@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "stories": [
+    {
+     "title": "A Decade Ahead: AI Heart Attack Predictor gets NHS Approval",
+     "source": "DESIblitz",
+     "url": "https://www.desiblitz.com/content/a-decade-ahead-ai-heart-attack-predictor-gets-nhs-approval",
+     "synopsis": "An AI tool called CaRi-Heart has been approved for NHS use in England, and it reads heart CT scans to spot hidden signs of inflammation around the coronary arteries. It helps doctors find chest-pain patients at higher risk who might otherwise be missed. Oxford research suggests that for every 5,000 scans analysed it could mean 129 fewer cardiac deaths and 96 fewer heart attacks.",
+     "image": "https://www.desiblitz.com/wp-content/uploads/2026/12/Untitled20design.png",
+     "category": "Medicine",
+     "emoji": "❤️"
+    },
+    {
+     "title": "Access Granted",
+     "source": "UT News (The University of Texas at Austin)",
+     "url": "https://news.utexas.edu/2026/12/02/access-granted/",
+     "synopsis": "At the University of Texas at Austin, a graduate researcher's AI workflow is being scaled into a tool called Clearday. In one example, the program described a figure he had read past for years without ever really taking it in. The team hopes it could one day serve every student and faculty member at UT, and even people beyond it.",
+     "image": "https://news.utexas.edu/wp-content/uploads/jaxsen-day-headshot.jpeg",
+     "category": "Accessibility",
+     "emoji": "♿"
+    },
+    {
+     "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html",
+     "synopsis": "A study in Trends in Ecology & Evolution suggests using AI ethically to support nature's own regrowth rather than trying to design nature. The authors combine human judgment, the natural intelligence of ecosystems, and AI that can make restoration more precise and adaptive. AI could help people tailor forest recovery to local conditions and adjust it over time.",
+     "image": null,
+     "category": "Environment",
+     "emoji": "🌳"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "stories": [
     {
