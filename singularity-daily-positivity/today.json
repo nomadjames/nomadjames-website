@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "stories": [
     {
-      "title": "A Decade Ahead: AI Heart Attack Predictor gets NHS Approval",
-      "source": "DESIblitz",
-      "url": "https://www.desiblitz.com/content/a-decade-ahead-ai-heart-attack-predictor-gets-nhs-approval",
-      "synopsis": "An AI tool called CaRi-Heart has been approved for NHS use in England, and it reads heart CT scans to spot hidden signs of inflammation around the coronary arteries. It helps doctors find chest-pain patients at higher risk who might otherwise be missed. Oxford research suggests that for every 5,000 scans analysed it could mean 129 fewer cardiac deaths and 96 fewer heart attacks.",
-      "image": "https://www.desiblitz.com/wp-content/uploads/2026/12/Untitled20design.png",
-      "category": "Medicine",
-      "emoji": "❤️"
-    },
-    {
-      "title": "Access Granted",
-      "source": "UT News (The University of Texas at Austin)",
-      "url": "https://news.utexas.edu/2026/12/02/access-granted/",
-      "synopsis": "At the University of Texas at Austin, a graduate researcher's AI workflow is being scaled into a tool called Clearday. In one example, the program described a figure he had read past for years without ever really taking it in. The team hopes it could one day serve every student and faculty member at UT, and even people beyond it.",
-      "image": "https://news.utexas.edu/wp-content/uploads/jaxsen-day-headshot.jpeg",
-      "category": "Accessibility",
-      "emoji": "♿"
-    },
-    {
-      "title": "Study proposes integrating artificial intelligence and natural processes to restore forests",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-artificial-intelligence-natural-forests.html",
-      "synopsis": "A study in Trends in Ecology & Evolution suggests using AI ethically to support nature's own regrowth rather than trying to design nature. The authors combine human judgment, the natural intelligence of ecosystems, and AI that can make restoration more precise and adaptive. AI could help people tailor forest recovery to local conditions and adjust it over time.",
+      "title": "Umeå University and International Partners Develop DeepEST AI to Uncover Unknown Bacterial Protein Functions",
+      "source": "EuropaWire",
+      "url": "https://news.europawire.eu/umea-university-and-international-partners-develop-deepest-ai-to-uncover-unknown-bacterial-protein-functions/2026/12/03/17/55/09/191623/",
+      "synopsis": "Researchers at Umeå University, the Max Planck Institute of Biochemistry and ETH Zurich have built an AI tool called DeepEST. It can predict what previously unknown proteins do in disease-causing bacteria. Giving scientists clues about these mystery proteins is a hopeful step toward understanding the germs that make people sick.",
       "image": null,
-      "category": "Environment",
-      "emoji": "🌳"
+      "category": "Science",
+      "emoji": "🧬"
+    },
+    {
+      "title": "Nvidia Is Using AI to Spot Wildfires From Space. Because Every Minute Counts",
+      "source": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/ai/articles/nvidia-using-ai-spot-wildfires-153007160.html",
+      "synopsis": "Nvidia and Planet Labs are working on AI-powered satellite technology that could spot wildfires closer to the moment they start. Nvidia says detecting a fire within 30 minutes could give responders a 98% chance of immediate suppression. Faster alerts from above could help protect homes, forests and the people who live near them.",
+      "image": "https://s.yimg.com/lo/mysterio/api/451c2d591035550a2f5a03079677920446eecb19117c70b6746fe2a2854b68dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F477f83ec20b371f79d36a7d985eb58f4.jpg",
+      "category": "Safety",
+      "emoji": "🔥"
+    },
+    {
+      "title": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
+      "synopsis": "A new AI-powered technology shows how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma. It's an encouraging step toward understanding one of the toughest cancers.",
+      "image": "https://www.sciencedaily.com/images/scidaily-icon.png",
+      "category": "Medicine",
+      "emoji": "🧠"
     }
   ]
 }

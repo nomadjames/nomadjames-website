@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "stories": [
+    {
+     "title": "Umeå University and International Partners Develop DeepEST AI to Uncover Unknown Bacterial Protein Functions",
+     "source": "EuropaWire",
+     "url": "https://news.europawire.eu/umea-university-and-international-partners-develop-deepest-ai-to-uncover-unknown-bacterial-protein-functions/2026/12/03/17/55/09/191623/",
+     "synopsis": "Researchers at Umeå University, the Max Planck Institute of Biochemistry and ETH Zurich have built an AI tool called DeepEST. It can predict what previously unknown proteins do in disease-causing bacteria. Giving scientists clues about these mystery proteins is a hopeful step toward understanding the germs that make people sick.",
+     "image": null,
+     "category": "Science",
+     "emoji": "🧬"
+    },
+    {
+     "title": "Nvidia Is Using AI to Spot Wildfires From Space. Because Every Minute Counts",
+     "source": "Yahoo Tech",
+     "url": "https://tech.yahoo.com/ai/articles/nvidia-using-ai-spot-wildfires-153007160.html",
+     "synopsis": "Nvidia and Planet Labs are working on AI-powered satellite technology that could spot wildfires closer to the moment they start. Nvidia says detecting a fire within 30 minutes could give responders a 98% chance of immediate suppression. Faster alerts from above could help protect homes, forests and the people who live near them.",
+     "image": "https://s.yimg.com/lo/mysterio/api/451c2d591035550a2f5a03079677920446eecb19117c70b6746fe2a2854b68dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F477f83ec20b371f79d36a7d985eb58f4.jpg",
+     "category": "Safety",
+     "emoji": "🔥"
+    },
+    {
+     "title": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
+     "synopsis": "A new AI-powered technology shows how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma. It's an encouraging step toward understanding one of the toughest cancers.",
+     "image": "https://www.sciencedaily.com/images/scidaily-icon.png",
+     "category": "Medicine",
+     "emoji": "🧠"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "stories": [
     {
