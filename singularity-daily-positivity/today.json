@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stories": [
     {
-      "title": "Umeå University and International Partners Develop DeepEST AI to Uncover Unknown Bacterial Protein Functions",
-      "source": "EuropaWire",
-      "url": "https://news.europawire.eu/umea-university-and-international-partners-develop-deepest-ai-to-uncover-unknown-bacterial-protein-functions/2026/12/03/17/55/09/191623/",
-      "synopsis": "Researchers at Umeå University, the Max Planck Institute of Biochemistry and ETH Zurich have built an AI tool called DeepEST. It can predict what previously unknown proteins do in disease-causing bacteria. Giving scientists clues about these mystery proteins is a hopeful step toward understanding the germs that make people sick.",
+      "title": "Diagnostic accuracy of otitis media with and without a fictitious AI support among physicians in primary care and medical students",
+      "source": "PubMed (Scandinavian Journal of Primary Health Care)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41090395/",
+      "synopsis": "Ear infections are easy to misjudge, and over-diagnosis can lead to antibiotics being prescribed when they aren't needed. In this study, primary care physicians and medical students looked at 21 eardrum images, and a simulated AI helper lifted their overall accuracy from 64% to 75%. It also cut over-diagnosis and boosted confidence, a promising sign for better care and more careful antibiotic use.",
       "image": null,
-      "category": "Science",
-      "emoji": "🧬"
-    },
-    {
-      "title": "Nvidia Is Using AI to Spot Wildfires From Space. Because Every Minute Counts",
-      "source": "Yahoo Tech",
-      "url": "https://tech.yahoo.com/ai/articles/nvidia-using-ai-spot-wildfires-153007160.html",
-      "synopsis": "Nvidia and Planet Labs are working on AI-powered satellite technology that could spot wildfires closer to the moment they start. Nvidia says detecting a fire within 30 minutes could give responders a 98% chance of immediate suppression. Faster alerts from above could help protect homes, forests and the people who live near them.",
-      "image": "https://s.yimg.com/lo/mysterio/api/451c2d591035550a2f5a03079677920446eecb19117c70b6746fe2a2854b68dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbenzinga_79%2F477f83ec20b371f79d36a7d985eb58f4.jpg",
-      "category": "Safety",
-      "emoji": "🔥"
-    },
-    {
-      "title": "AI Reveals Why Deadly Brain Cancer May Be so Difficult to Stop",
-      "source": "ScienceDaily",
-      "url": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
-      "synopsis": "A new AI-powered technology shows how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma. It's an encouraging step toward understanding one of the toughest cancers.",
-      "image": "https://www.sciencedaily.com/images/scidaily-icon.png",
       "category": "Medicine",
-      "emoji": "🧠"
+      "emoji": "🩺"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "synopsis": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, with a robotic lab running the experiments and an AI model analyzing the results. Humans still oversee the work, but the team sees automated labs as a path to faster progress in areas like drug discovery and materials science. It's a hopeful glimpse of how AI and robots could help scientists explore new ideas.",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+      "category": "Science",
+      "emoji": "🧪"
+    },
+    {
+      "title": "NEC develops AI technology to autonomously obtain information needed for rescue and decision-making in response to changing disaster conditions, helping to accelerate disaster response",
+      "source": "NEC",
+      "url": "https://www.nec.com/en/press/202612/global_20261202_01.html",
+      "synopsis": "NEC has developed AI that pulls together data from satellites, drones and other sources to help disaster teams decide what to do next. Responders tell the system what they need to know, such as the best rescue routes, and it keeps analyzing conditions as they change. It also shows the information behind its suggestions, so people stay in charge of evacuation and rescue decisions.",
+      "image": "https://www.nec.com/en/press/202612/images/0201_ogp.jpg",
+      "category": "Safety",
+      "emoji": "🚁"
     }
   ]
 }

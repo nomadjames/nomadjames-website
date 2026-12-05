@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "stories": [
+    {
+     "title": "Diagnostic accuracy of otitis media with and without a fictitious AI support among physicians in primary care and medical students",
+     "source": "PubMed (Scandinavian Journal of Primary Health Care)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/41090395/",
+     "synopsis": "Ear infections are easy to misjudge, and over-diagnosis can lead to antibiotics being prescribed when they aren't needed. In this study, primary care physicians and medical students looked at 21 eardrum images, and a simulated AI helper lifted their overall accuracy from 64% to 75%. It also cut over-diagnosis and boosted confidence, a promising sign for better care and more careful antibiotic use.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🩺"
+    },
+    {
+     "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+     "synopsis": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, with a robotic lab running the experiments and an AI model analyzing the results. Humans still oversee the work, but the team sees automated labs as a path to faster progress in areas like drug discovery and materials science. It's a hopeful glimpse of how AI and robots could help scientists explore new ideas.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
+     "category": "Science",
+     "emoji": "🧪"
+    },
+    {
+     "title": "NEC develops AI technology to autonomously obtain information needed for rescue and decision-making in response to changing disaster conditions, helping to accelerate disaster response",
+     "source": "NEC",
+     "url": "https://www.nec.com/en/press/202612/global_20261202_01.html",
+     "synopsis": "NEC has developed AI that pulls together data from satellites, drones and other sources to help disaster teams decide what to do next. Responders tell the system what they need to know, such as the best rescue routes, and it keeps analyzing conditions as they change. It also shows the information behind its suggestions, so people stay in charge of evacuation and rescue decisions.",
+     "image": "https://www.nec.com/en/press/202612/images/0201_ogp.jpg",
+     "category": "Safety",
+     "emoji": "🚁"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "stories": [
     {
