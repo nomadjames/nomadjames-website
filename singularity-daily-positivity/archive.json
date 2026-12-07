@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "stories": [
+    {
+     "title": "Cambridge's RADAR AI Detects All 13 Confirmed Kidney Cancers in Real 4,000-Person UK Screening Trial",
+     "source": "AI Weekly",
+     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05",
+     "synopsis": "A Cambridge-led deep learning tool called RADAR looked at low-dose CT scans from 3,999 people in the UK's Yorkshire Kidney Screening Trial and flagged every one of the 13 confirmed kidney cancers. It did so with 93.4% specificity, which is encouraging news for catching this cancer in screening. The results were published in Nature Health on December 4.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🩺"
+    },
+    {
+     "title": "Researchers show how to design more accessible AI",
+     "source": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-accessible-ai.html",
+     "synopsis": "Georgia Tech researchers asked five blind or low-vision high school students to help design an AI assistant for learning to code through music. The students wanted it to help them navigate nonvisually, spot coding errors and work through solutions step by step, rather than just handing over finished answers. Putting these learners' ideas first is a thoughtful way to build AI that works for everyone.",
+     "image": null,
+     "category": "Education",
+     "emoji": "🎵"
+    },
+    {
+     "title": "Gemini 4 Live is learning to describe the world to blind users before they ask",
+     "source": "Digital Trends",
+     "url": "https://www.digitaltrends.com/phones/gemini-4-live-is-learning-to-describe-the-world-to-blind-users-before-they-ask/",
+     "synopsis": "Aira, a service that connects blind and low-vision people with trained human interpreters by video call, is testing a prototype built on Google's new voice model. It follows the camera feed, describes the surroundings and points out new things as they appear, without the user having to ask again. It's still a developer preview for now, but it's a promising step toward more independent everyday navigation.",
+     "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-4-live-aira-ai.jpg?resize=1200%2C630&ssl=1",
+     "category": "Accessibility",
+     "emoji": "👁️"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "stories": [
     {
