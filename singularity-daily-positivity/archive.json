@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "stories": [
+    {
+     "title": "New coronaviruses discovered in museum's frozen bats with help of AI",
+     "source": "Discover SWNS",
+     "url": "https://discover.swns.com/2026/12/new-coronaviruses-discovered-in-museums-frozen-bats-with-help-of-ai/",
+     "synopsis": "AI has helped scientists spot new coronaviruses hiding in a museum's frozen bat collection. The Cambridge-led international team also found three sequences of paramyxoviruses, a family that includes viruses known to cause fatal disease in humans. Knowing where pandemic-threat viruses circulate is vital to stopping them from jumping to people, so this gives disease detectives a head start.",
+     "image": "https://discover.swns.com/wp-content/uploads/2026/12/SWNS_FROZEN_BATS_003_189614_0013617-1-1536x1025.jpg",
+     "category": "Medicine",
+     "emoji": "🦇"
+    },
+    {
+     "title": "AI Helps FAU Researchers Spot Beluga Whales and Calves in Drone Images",
+     "source": "DeeperBlue",
+     "url": "https://www.deeperblue.com/ai-helps-fau-researchers-spot-beluga-whales-and-calves-in-drone-images/",
+     "synopsis": "Florida Atlantic University researchers have built an AI approach that finds and tracks beluga whales in drone images with far less human labelling. Starting from just 34 labeled images, it improved calf detection by 24.3% and adult detection by 16.8% over a supervised baseline. That could make it easier to keep track of Arctic belugas as conditions change. The results were published in Frontiers in Marine Science.",
+     "image": "https://www.deeperblue.com/wp-content/uploads/2026/05/carol-highsmith-s-america-oAo-lMp1EMI-unsplash.jpg",
+     "category": "Environment",
+     "emoji": "🐋"
+    },
+    {
+     "title": "AI can help disaster relief.",
+     "source": "The Chronicle of Philanthropy",
+     "url": "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
+     "synopsis": "When storms and other disasters strike, AI can help sort out who has evacuated, how traffic looks on escape routes and where shelters have space. United Way of Metro Chicago is deploying AI-enabled flood sensors across the city to give residents real-time, hyperlocal information during storms. In Southeast Louisiana, a United Way is working on an AI mobile app that gathers shelter locations and safe evacuation routes in one place. The Markle Foundation is pushing to keep a human element at the centre of it all.",
+     "image": "https://www.philanthropy.com/wp-content/uploads/2026/11/News-Daniels-AIDisaster-26290015117295.jpg?v=1796225299",
+     "category": "Safety",
+     "emoji": "🌊"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "stories": [
     {

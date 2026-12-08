@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "stories": [
     {
-      "title": "Cambridge's RADAR AI Detects All 13 Confirmed Kidney Cancers in Real 4,000-Person UK Screening Trial",
-      "source": "AI Weekly",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-05",
-      "synopsis": "A Cambridge-led deep learning tool called RADAR looked at low-dose CT scans from 3,999 people in the UK's Yorkshire Kidney Screening Trial and flagged every one of the 13 confirmed kidney cancers. It did so with 93.4% specificity, which is encouraging news for catching this cancer in screening. The results were published in Nature Health on December 4.",
-      "image": null,
+      "title": "New coronaviruses discovered in museum's frozen bats with help of AI",
+      "source": "Discover SWNS",
+      "url": "https://discover.swns.com/2026/12/new-coronaviruses-discovered-in-museums-frozen-bats-with-help-of-ai/",
+      "synopsis": "AI has helped scientists spot new coronaviruses hiding in a museum's frozen bat collection. The Cambridge-led international team also found three sequences of paramyxoviruses, a family that includes viruses known to cause fatal disease in humans. Knowing where pandemic-threat viruses circulate is vital to stopping them from jumping to people, so this gives disease detectives a head start.",
+      "image": "https://discover.swns.com/wp-content/uploads/2026/12/SWNS_FROZEN_BATS_003_189614_0013617-1-1536x1025.jpg",
       "category": "Medicine",
-      "emoji": "🩺"
+      "emoji": "🦇"
     },
     {
-      "title": "Researchers show how to design more accessible AI",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-accessible-ai.html",
-      "synopsis": "Georgia Tech researchers asked five blind or low-vision high school students to help design an AI assistant for learning to code through music. The students wanted it to help them navigate nonvisually, spot coding errors and work through solutions step by step, rather than just handing over finished answers. Putting these learners' ideas first is a thoughtful way to build AI that works for everyone.",
-      "image": null,
-      "category": "Education",
-      "emoji": "🎵"
+      "title": "AI Helps FAU Researchers Spot Beluga Whales and Calves in Drone Images",
+      "source": "DeeperBlue",
+      "url": "https://www.deeperblue.com/ai-helps-fau-researchers-spot-beluga-whales-and-calves-in-drone-images/",
+      "synopsis": "Florida Atlantic University researchers have built an AI approach that finds and tracks beluga whales in drone images with far less human labelling. Starting from just 34 labeled images, it improved calf detection by 24.3% and adult detection by 16.8% over a supervised baseline. That could make it easier to keep track of Arctic belugas as conditions change. The results were published in Frontiers in Marine Science.",
+      "image": "https://www.deeperblue.com/wp-content/uploads/2026/05/carol-highsmith-s-america-oAo-lMp1EMI-unsplash.jpg",
+      "category": "Environment",
+      "emoji": "🐋"
     },
     {
-      "title": "Gemini 4 Live is learning to describe the world to blind users before they ask",
-      "source": "Digital Trends",
-      "url": "https://www.digitaltrends.com/phones/gemini-4-live-is-learning-to-describe-the-world-to-blind-users-before-they-ask/",
-      "synopsis": "Aira, a service that connects blind and low-vision people with trained human interpreters by video call, is testing a prototype built on Google's new voice model. It follows the camera feed, describes the surroundings and points out new things as they appear, without the user having to ask again. It's still a developer preview for now, but it's a promising step toward more independent everyday navigation.",
-      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/gemini-4-live-aira-ai.jpg?resize=1200%2C630&ssl=1",
-      "category": "Accessibility",
-      "emoji": "👁️"
+      "title": "AI can help disaster relief.",
+      "source": "The Chronicle of Philanthropy",
+      "url": "https://www.philanthropy.com/news/ai-can-help-disaster-relief-philanthropy-can-help-it-be-more-useful/",
+      "synopsis": "When storms and other disasters strike, AI can help sort out who has evacuated, how traffic looks on escape routes and where shelters have space. United Way of Metro Chicago is deploying AI-enabled flood sensors across the city to give residents real-time, hyperlocal information during storms. In Southeast Louisiana, a United Way is working on an AI mobile app that gathers shelter locations and safe evacuation routes in one place. The Markle Foundation is pushing to keep a human element at the centre of it all.",
+      "image": "https://www.philanthropy.com/wp-content/uploads/2026/11/News-Daniels-AIDisaster-26290015117295.jpg?v=1796225299",
+      "category": "Safety",
+      "emoji": "🌊"
     }
   ]
 }
