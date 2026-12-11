@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "stories": [
+    {
+     "title": "AI spots cancer in tissue frozen during surgery in hospital tests",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
+     "synopsis": "Surgeons often need answers about a tissue sample while the patient is still on the table. A new AI model called CRISP was trained directly on frozen tissue sections, the kind pathologists examine during surgery. In a study across three hospitals in mainland China, published in Nature Medicine, it accurately told benign from malignant tissue and performed consistently across diverse cases.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🔬"
+    },
+    {
+     "title": "This AI system could speed up medicine, energy and security research",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-medicine-energy.html",
+     "synopsis": "A Northeastern-led team is developing an AI system called CLARA to help plan rare-isotope experiments, tune magnetic separator settings and monitor operations. It's projected to save about 500 hours of research time each year, freeing scientists to focus on discovery. Human oversight stays in place to check the settings and results.",
+     "image": null,
+     "category": "Science",
+     "emoji": "⚛️"
+    },
+    {
+     "title": "Passenger transport scientists use AI to accelerate decarbonization research",
+     "source": "Tech Xplore",
+     "url": "https://techxplore.com/news/2026-12-passenger-scientists-ai-decarbonization.html",
+     "synopsis": "Researchers at Heriot-Watt University are using AI to build transport simulators that behave more like real people. The work is part of a demonstration project in the West Midlands that looks for ways to encourage car users to take buses, ride bikes or walk. AI helps by labeling data that would be impractical to sort by hand for 3 million individuals, speeding up the search for greener travel habits.",
+     "image": null,
+     "category": "Environment",
+     "emoji": "🚲"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "stories": [
     {
