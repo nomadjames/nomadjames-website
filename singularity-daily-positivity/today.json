@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "stories": [
     {
-      "title": "AI spots cancer in tissue frozen during surgery in hospital tests",
+      "title": "AI and radiologists do best when each helps the other",
       "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
-      "synopsis": "Surgeons often need answers about a tissue sample while the patient is still on the table. A new AI model called CRISP was trained directly on frozen tissue sections, the kind pathologists examine during surgery. In a study across three hospitals in mainland China, published in Nature Medicine, it accurately told benign from malignant tissue and performed consistently across diverse cases.",
+      "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
+      "synopsis": "In a University College London-led study, 11 consultant radiologists from six London hospitals reviewed 564 brain tumor MRI scans, alone or with an AI overlay. AI help made 8 of the 11 radiologists more accurate and cut review time by a third. The radiologists' input also made the AI better, so each side helped the other.",
       "image": null,
       "category": "Medicine",
-      "emoji": "🔬"
+      "emoji": "🧠"
     },
     {
-      "title": "This AI system could speed up medicine, energy and security research",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-medicine-energy.html",
-      "synopsis": "A Northeastern-led team is developing an AI system called CLARA to help plan rare-isotope experiments, tune magnetic separator settings and monitor operations. It's projected to save about 500 hours of research time each year, freeing scientists to focus on discovery. Human oversight stays in place to check the settings and results.",
-      "image": null,
-      "category": "Science",
-      "emoji": "⚛️"
-    },
-    {
-      "title": "Passenger transport scientists use AI to accelerate decarbonization research",
-      "source": "Tech Xplore",
-      "url": "https://techxplore.com/news/2026-12-passenger-scientists-ai-decarbonization.html",
-      "synopsis": "Researchers at Heriot-Watt University are using AI to build transport simulators that behave more like real people. The work is part of a demonstration project in the West Midlands that looks for ways to encourage car users to take buses, ride bikes or walk. AI helps by labeling data that would be impractical to sort by hand for 3 million individuals, speeding up the search for greener travel habits.",
-      "image": null,
+      "title": "Using AI well in wildlife conservation",
+      "source": "Wildhub",
+      "url": "https://wildhub.community/posts/using-ai-well-in-wildlife-conservation",
+      "synopsis": "AI is already helping people protect wildlife. Deep learning models identified species in 99.3% of a 3.2 million-image camera trap dataset, matching volunteers' 96.6% accuracy and potentially saving more than eight years of labelling. In field tests in Cambodia, rangers guided by a poaching-prediction system removed over 1,000 snares in one month.",
+      "image": "https://wildhub.community/cdn-cgi/image/metadata=copyright,fit=scale-down,format=auto,quality=95/https://public-storage.zapnito.com/5loHnt3Tx5S89QIA-9UHk_KhGbsYy_AeopKcYQMfWwY",
       "category": "Environment",
-      "emoji": "🚲"
+      "emoji": "🐆"
+    },
+    {
+      "title": "OpenAI Says Its AI Maps Proteins in Hours Instead of Weeks",
+      "source": "Unrot",
+      "url": "https://www.unrot.co/ai-news/2026/12/11",
+      "synopsis": "OpenAI says its GPT-6.2 Astra model can turn raw cryo-electron microscopy recordings of frozen molecules into 3D protein maps, a slow step in finding new medicines. Without specialist software, it wrote its own, and OpenAI says it mainly matched experts on easier proteins. Faster maps could leave scientists more time to look for treatments.",
+      "image": "https://auth.buildfastwithai.com/storage/v1/object/public/unrot.co/unrot-og-image-home.png",
+      "category": "Science",
+      "emoji": "🧬"
     }
   ]
 }

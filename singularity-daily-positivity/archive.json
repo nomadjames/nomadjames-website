@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "stories": [
+    {
+     "title": "AI and radiologists do best when each helps the other",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
+     "synopsis": "In a University College London-led study, 11 consultant radiologists from six London hospitals reviewed 564 brain tumor MRI scans, alone or with an AI overlay. AI help made 8 of the 11 radiologists more accurate and cut review time by a third. The radiologists' input also made the AI better, so each side helped the other.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🧠"
+    },
+    {
+     "title": "Using AI well in wildlife conservation",
+     "source": "Wildhub",
+     "url": "https://wildhub.community/posts/using-ai-well-in-wildlife-conservation",
+     "synopsis": "AI is already helping people protect wildlife. Deep learning models identified species in 99.3% of a 3.2 million-image camera trap dataset, matching volunteers' 96.6% accuracy and potentially saving more than eight years of labelling. In field tests in Cambodia, rangers guided by a poaching-prediction system removed over 1,000 snares in one month.",
+     "image": "https://wildhub.community/cdn-cgi/image/metadata=copyright,fit=scale-down,format=auto,quality=95/https://public-storage.zapnito.com/5loHnt3Tx5S89QIA-9UHk_KhGbsYy_AeopKcYQMfWwY",
+     "category": "Environment",
+     "emoji": "🐆"
+    },
+    {
+     "title": "OpenAI Says Its AI Maps Proteins in Hours Instead of Weeks",
+     "source": "Unrot",
+     "url": "https://www.unrot.co/ai-news/2026/12/11",
+     "synopsis": "OpenAI says its GPT-6.2 Astra model can turn raw cryo-electron microscopy recordings of frozen molecules into 3D protein maps, a slow step in finding new medicines. Without specialist software, it wrote its own, and OpenAI says it mainly matched experts on easier proteins. Faster maps could leave scientists more time to look for treatments.",
+     "image": "https://auth.buildfastwithai.com/storage/v1/object/public/unrot.co/unrot-og-image-home.png",
+     "category": "Science",
+     "emoji": "🧬"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "stories": [
     {
