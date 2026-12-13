@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "stories": [
+    {
+     "title": "AI for science newsletter - December 2026",
+     "source": "AI for Science (Substack)",
+     "url": "https://aiscience.substack.com/p/ai-for-science-newsletter-december",
+     "synopsis": "Anthropic's biology team, working with Claude, has helped work out the structure of a protein encoded by a virus that infects bacteria. The team reports cutting the time needed to purify the particles from three days to an hour and a half. The same roundup describes a Shanghai Jiao Tong University lab where an AI system coordinated over 20 types of instruments across more than 11,000 steps.",
+     "image": null,
+     "category": "Science",
+     "emoji": "🔬"
+    },
+    {
+     "title": "10-minute brief, December 12, 2026: Workers AI - Introducing",
+     "source": "Daily brief (rclabs)",
+     "url": "https://daily.rclabs.in/d/2026-12-12",
+     "synopsis": "Google DeepMind unveiled two research models, CANOS-PST and CANOS-Switch, that can find ways to reroute electricity around overloaded power lines in milliseconds. They do it using the transformers and switches the grid already has. It's a promising step toward keeping the lights on more smoothly.",
+     "image": "https://daily.rclabs.in/og/d/2026-12-12.png",
+     "category": "Everyday life",
+     "emoji": "💡"
+    },
+    {
+     "title": "12 December 2026: Daily AI News Updates (OSU neuroscience and robotics safety item)",
+     "source": "AI Universe Journal",
+     "url": "https://aiuniversejournal.org/issues/2026-12-12/",
+     "synopsis": "Oklahoma State University researchers are blending neuroscience and robotics to improve safety in high-risk environments. The item appears in the Dec 12 roundup, which links to the university's own news post. It's a hopeful example of research aimed at protecting people who work in dangerous settings.",
+     "image": "https://aiuniversejournal.org/issues/2026-12-12/og.jpg",
+     "category": "Safety",
+     "emoji": "🦺"
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "stories": [
     {

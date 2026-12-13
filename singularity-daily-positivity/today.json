@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "stories": [
     {
-      "title": "AI and radiologists do best when each helps the other",
-      "source": "Medical Xpress",
-      "url": "https://medicalxpress.com/news/2026-12-ai-radiologists.html",
-      "synopsis": "In a University College London-led study, 11 consultant radiologists from six London hospitals reviewed 564 brain tumor MRI scans, alone or with an AI overlay. AI help made 8 of the 11 radiologists more accurate and cut review time by a third. The radiologists' input also made the AI better, so each side helped the other.",
+      "title": "AI for science newsletter - December 2026",
+      "source": "AI for Science (Substack)",
+      "url": "https://aiscience.substack.com/p/ai-for-science-newsletter-december",
+      "synopsis": "Anthropic's biology team, working with Claude, has helped work out the structure of a protein encoded by a virus that infects bacteria. The team reports cutting the time needed to purify the particles from three days to an hour and a half. The same roundup describes a Shanghai Jiao Tong University lab where an AI system coordinated over 20 types of instruments across more than 11,000 steps.",
       "image": null,
-      "category": "Medicine",
-      "emoji": "🧠"
-    },
-    {
-      "title": "Using AI well in wildlife conservation",
-      "source": "Wildhub",
-      "url": "https://wildhub.community/posts/using-ai-well-in-wildlife-conservation",
-      "synopsis": "AI is already helping people protect wildlife. Deep learning models identified species in 99.3% of a 3.2 million-image camera trap dataset, matching volunteers' 96.6% accuracy and potentially saving more than eight years of labelling. In field tests in Cambodia, rangers guided by a poaching-prediction system removed over 1,000 snares in one month.",
-      "image": "https://wildhub.community/cdn-cgi/image/metadata=copyright,fit=scale-down,format=auto,quality=95/https://public-storage.zapnito.com/5loHnt3Tx5S89QIA-9UHk_KhGbsYy_AeopKcYQMfWwY",
-      "category": "Environment",
-      "emoji": "🐆"
-    },
-    {
-      "title": "OpenAI Says Its AI Maps Proteins in Hours Instead of Weeks",
-      "source": "Unrot",
-      "url": "https://www.unrot.co/ai-news/2026/12/11",
-      "synopsis": "OpenAI says its GPT-6.2 Astra model can turn raw cryo-electron microscopy recordings of frozen molecules into 3D protein maps, a slow step in finding new medicines. Without specialist software, it wrote its own, and OpenAI says it mainly matched experts on easier proteins. Faster maps could leave scientists more time to look for treatments.",
-      "image": "https://auth.buildfastwithai.com/storage/v1/object/public/unrot.co/unrot-og-image-home.png",
       "category": "Science",
-      "emoji": "🧬"
+      "emoji": "🔬"
+    },
+    {
+      "title": "10-minute brief, December 12, 2026: Workers AI - Introducing",
+      "source": "Daily brief (rclabs)",
+      "url": "https://daily.rclabs.in/d/2026-12-12",
+      "synopsis": "Google DeepMind unveiled two research models, CANOS-PST and CANOS-Switch, that can find ways to reroute electricity around overloaded power lines in milliseconds. They do it using the transformers and switches the grid already has. It's a promising step toward keeping the lights on more smoothly.",
+      "image": "https://daily.rclabs.in/og/d/2026-12-12.png",
+      "category": "Everyday life",
+      "emoji": "💡"
+    },
+    {
+      "title": "12 December 2026: Daily AI News Updates (OSU neuroscience and robotics safety item)",
+      "source": "AI Universe Journal",
+      "url": "https://aiuniversejournal.org/issues/2026-12-12/",
+      "synopsis": "Oklahoma State University researchers are blending neuroscience and robotics to improve safety in high-risk environments. The item appears in the Dec 12 roundup, which links to the university's own news post. It's a hopeful example of research aimed at protecting people who work in dangerous settings.",
+      "image": "https://aiuniversejournal.org/issues/2026-12-12/og.jpg",
+      "category": "Safety",
+      "emoji": "🦺"
     }
   ]
 }
