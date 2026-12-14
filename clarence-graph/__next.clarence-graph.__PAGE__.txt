@@ -2,8 +2,8 @@
 6:I[97367,["/_next/static/chunks/0wg5ny-8qltn9.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
 :HL["/_next/static/chunks/0ewoyzg50cw.z.css","style"]
-2:["$","section",null,{"aria-labelledby":"clarence-graph-no-js-title","style":{"position":"fixed","inset":0,"zIndex":1000,"display":"block","padding":"6rem 2rem 2rem","overflowY":"auto","background":"#050505","color":"#f5f5f5"},"children":[["$","h2",null,{"id":"clarence-graph-no-js-title","style":{"color":"inherit"},"children":"Clarence Knowledge Graph"}],["$","p",null,{"children":["This is an interactive, public-safe view of relationships in what Clarence, my AI system, knows. JavaScript is required to explore the graph; without it, read the"," ",["$","a",null,{"href":"/clarence-memory-system/","children":"memory-system overview"}],"."]}]]}]
-3:T44d2,<!DOCTYPE html>
+2:["$","section",null,{"aria-labelledby":"clarence-graph-no-js-title","style":{"position":"fixed","inset":0,"zIndex":1000,"display":"block","padding":"6rem 2rem 2rem","overflowY":"auto","background":"#050505","color":"#f5f5f5"},"children":[["$","h2",null,{"id":"clarence-graph-no-js-title","style":{"color":"inherit"},"children":"Clarence Knowledge Graph"}],["$","p",null,{"children":["The October 4, 2026 export shows anonymous record types and their connections. JavaScript is required to explore the graph; without it, read the"," ",["$","a",null,{"href":"/clarence-memory-system/","children":"memory-system overview"}],"."]}]]}]
+3:T4604,<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -94,10 +94,10 @@
     /* === Stats Badge (top-right) === */
     #stats {
       position: fixed; top: 12px; right: 12px; z-index: 50;
-      padding: 6px 12px; border-radius: 20px;
+      max-width: calc(100% - 24px); padding: 6px 12px; border-radius: 20px;
       background: rgba(255,255,255,0.06); backdrop-filter: blur(8px);
       border: 1px solid rgba(255,255,255,0.08);
-      font-size: 11px; color: rgba(255,255,255,0.45);
+      font-size: 11px; color: #ccc;
       letter-spacing: 0.3px; opacity: 0; transition: opacity 0.6s ease;
     }
     #stats.visible { opacity: 1; }
@@ -139,7 +139,7 @@
   <noscript>
     <section aria-labelledby="clarence-graph-no-js-title" style="position:fixed;inset:0;z-index:1000;display:block;padding:2rem;background:#050505;color:#f5f5f5">
       <h1 id="clarence-graph-no-js-title">Clarence Knowledge Graph</h1>
-      <p>This public-safe graph is interactive and requires JavaScript to explore. Without it, read the <a href="/clarence-memory-system/">public-safe memory-system overview</a>.</p>
+      <p>The October 4, 2026 export shows anonymous record types and their connections. JavaScript is required to explore it. Without it, read the <a href="/clarence-memory-system/">memory-system overview</a>.</p>
     </section>
   </noscript>
   <!-- Loading overlay -->
@@ -149,7 +149,10 @@
   </div>
 
   <!-- Stats badge -->
-  <div id="stats"></div>
+  <div id="stats">
+    <p id="graph-description">Anonymous record types and their connections</p>
+    <p id="graph-counts"></p>
+  </div>
 
   <!-- Legend (populated dynamically) -->
   <div id="legend"></div>
@@ -161,7 +164,7 @@
   </div>
 
   <!-- Graph canvas -->
-  <div id="graph" role="application" aria-labelledby="graph-title" aria-describedby="graph-instructions"></div>
+  <div id="graph" role="application" aria-labelledby="graph-title" aria-describedby="graph-description graph-instructions"></div>
 
   <details id="accessible-explorer">
     <summary>Browse graph nodes without the canvas</summary>
@@ -365,7 +368,8 @@
             month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',
           })
         : 'date unavailable';
-      document.getElementById('stats').textContent = `${nodeCount} connected · ${edgeCount} links · ${unlinkedCount} unlinked omitted · ${snapshotDate}`;
+      document.getElementById('graph-description').textContent = `Anonymous record types and their connections · ${snapshotDate} export`;
+      document.getElementById('graph-counts').textContent = `${nodeCount} connected nodes · ${edgeCount} links · ${unlinkedCount} unlinked omitted`;
 
       // --- Populate Legend (only types present in data) ---
       const typesPresent = new Map();
@@ -469,7 +473,7 @@
   </script>
 </body>
 </html>
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","tabIndex":-1,"className":"page-module__U7mUlq__page","data-ember-page":"immersive","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Clarence Knowledge Graph\",\"description\":\"An interactive map of what Clarence knows, with private content removed.\",\"url\":\"https://nomadjames.com/clarence-graph/\",\"datePublished\":\"2026-04-12\",\"dateModified\":\"2026-08-25\",\"author\":{\"@type\":\"Person\",\"name\":\"James Dishman\",\"url\":\"https://nomadjames.com\"}}"}}]],["$","h1",null,{"className":"sr-only","children":"Clarence Knowledge Graph"}],["$","noscript",null,{"children":"$2"}],["$","iframe",null,{"srcDoc":"$3","title":"Clarence Knowledge Graph","loading":"lazy","className":"page-module__U7mUlq__frame"}]]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HDozTsY9CHg31MfJxYxwR"}
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","tabIndex":-1,"className":"page-module__U7mUlq__page","data-ember-page":"immersive","children":[[["$","script","0",{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Clarence Knowledge Graph\",\"description\":\"The October 4, 2026 snapshot shows types of records and how they connect. The text of each record stays private.\",\"url\":\"https://nomadjames.com/clarence-graph/\",\"datePublished\":\"2026-04-12\",\"dateModified\":\"2026-12-13\",\"author\":{\"@type\":\"Person\",\"name\":\"James Dishman\",\"url\":\"https://nomadjames.com\"}}"}}]],["$","h1",null,{"className":"sr-only","children":"Clarence Knowledge Graph"}],["$","p",null,{"className":"sr-only","children":"Explore anonymous record types and their connections in the October 4, 2026 export."}],["$","noscript",null,{"children":"$2"}],["$","iframe",null,{"srcDoc":"$3","title":"Clarence Knowledge Graph","loading":"lazy","className":"page-module__U7mUlq__frame"}]]}],["$L4"],"$L5"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"7zcVCtsj2EAV62TbNmwGD"}
 4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0ewoyzg50cw.z.css","precedence":"next"}]
 5:["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]
 8:null

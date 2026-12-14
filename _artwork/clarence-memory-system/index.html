@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>How Clarence Remembers | James Dishman</title>
-<meta name="description" content="A public-safe architecture report on Clarence: prompt context, session recall, structured memory, semantic retrieval, the system Wiki, procedural skills, and governed maintenance.">
+<meta name="description" content="Where Clarence stores and searches memory, and who can update it.">
 <link rel="canonical" href="https://nomadjames.com/clarence-memory-system/">
 <meta property="og:title" content="How Clarence Remembers | James Dishman">
-<meta property="og:description" content="A public-safe map of the current Clarence memory system and the boundaries that keep it useful.">
+<meta property="og:description" content="Where Clarence stores and searches memory, and who can update it.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://nomadjames.com/clarence-memory-system/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TechArticle","headline":"How Clarence Remembers","description":"A public-safe architecture report on the current Clarence memory system.","author":{"@type":"Person","name":"James Dishman"},"datePublished":"2026-07-15","dateModified":"2026-11-13","url":"https://nomadjames.com/clarence-memory-system/"}
+{"@context":"https://schema.org","@type":"TechArticle","headline":"How Clarence Remembers","description":"Where Clarence stores and searches memory, and who can update it.","author":{"@type":"Person","name":"James Dishman"},"datePublished":"2026-07-15","dateModified":"2026-12-13","about":{"@type":"Dataset","name":"Clarence memory counts","dateModified":"2026-11-13"},"url":"https://nomadjames.com/clarence-memory-system/"}
 </script>
 <style>
   :root {
@@ -127,31 +127,30 @@
 <div class="page">
   <div class="topbar">
     <a class="back" href="/portfolio/clarence">← Clarence case study</a>
-    <span class="stamp">Public-safe architecture · November 13, 2026</span>
+    <span class="stamp">Snapshot: <time id="memory-snapshot-date" datetime="2026-11-13">November 13, 2026</time></span>
   </div>
 
   <header>
     <div class="eyebrow">Clarence system report</div>
     <h1>How Clarence remembers</h1>
-    <p class="lead">Memory is not one database. It is a governed stack of prompt context, transcript recall, structured knowledge, semantic indexes, a human-readable Wiki, procedural skills, and temporary execution state.</p>
-    <div class="verdict"><strong>The system is live and useful.</strong> Its value comes from separating those jobs instead of calling every stored thing memory. Clarence decides what becomes durable, where it belongs, and what must remain temporary.</div>
+    <p class="lead">Clarence loads a short set of notes into each conversation and keeps a separate history of past sessions. Agents search the database for memories and facts. The Wiki holds project summaries, decisions and source references.</p>
+    <p>Clarence and other agents submit proposed updates. Reed reviews them and is the only agent that can write to the memory database.</p>
 
-    <div class="metrics" aria-label="Verified public-safe memory snapshot">
-      <div class="metric"><span class="metric-value">3,781</span><span class="metric-label">Current memories</span></div>
-      <div class="metric"><span class="metric-value">10,319</span><span class="metric-label">Current facts</span></div>
+    <div class="metrics" aria-label="Memory database snapshot">
+      <div class="metric"><span class="metric-value">3,781</span><span class="metric-label">Active memories</span></div>
+      <div class="metric"><span class="metric-value">10,319</span><span class="metric-label">Active facts</span></div>
       <div class="metric"><span class="metric-value">2,158</span><span class="metric-label">Indexed vault notes</span></div>
-      <div class="metric"><span class="metric-value">4</span><span class="metric-label">Local vector lanes</span></div>
+      <div class="metric"><span class="metric-value">4</span><span class="metric-label">Search indexes</span></div>
     </div>
-    <p class="snapshot">Verified November 13, 2026. Counts are a reviewed snapshot, not real-time telemetry.</p>
   </header>
 
   <section id="architecture">
-    <div class="section-head"><span class="section-index">01 · Architecture</span><h2>The current system</h2></div>
+    <div class="section-head"><span class="section-index">01 · Architecture</span><h2>The current system at the time of the snapshot</h2></div>
     <p class="section-intro">A message enters through Hermes. Bounded context is assembled for the turn. Durable knowledge stays in separate stores with separate write rules. Read-only clients do not become peer memory writers.</p>
     <div class="diagram-shell">
       <p class="diagram-label">Solid green lines write · dashed orange lines read · dotted gray lines stage or report</p>
       <svg viewBox="0 0 1160 720" role="img" aria-labelledby="architectureTitle architectureDesc" xmlns="http://www.w3.org/2000/svg">
-        <title id="architectureTitle">Public-safe Clarence memory system architecture</title>
+        <title id="architectureTitle">Clarence memory system architecture</title>
         <desc id="architectureDesc">A layered diagram of the Hermes runtime, prompt context, session history, retrieval tools, structured memory, Wiki, skills, run-state, corpus staging, maintenance, and read-only external clients.</desc>
         <defs>
           <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1f1f1f" stroke-width=".7"/></pattern>
@@ -176,7 +175,7 @@
         </g>
         <g font-family="ui-monospace,monospace" text-anchor="middle">
           <g><rect x="50" y="50" width="200" height="54" rx="6" fill="#111" stroke="#77716a"/><text x="150" y="73" font-size="12" fill="#f3efe7">James + local surfaces</text><text x="150" y="91" font-size="8" fill="#a9a39a">chat · terminal · dashboard</text></g>
-          <g><rect x="390" y="44" width="380" height="66" rx="7" fill="#1b120b" stroke="#e8913a" stroke-width="2"/><text x="580" y="71" font-size="14" fill="#f3efe7">Hermes / Clarence</text><text x="580" y="92" font-size="9" fill="#f0b47d">orchestration · judgment · canonical write gate</text></g>
+          <g><rect x="390" y="44" width="380" height="66" rx="7" fill="#1b120b" stroke="#e8913a" stroke-width="2"/><text x="580" y="71" font-size="14" fill="#f3efe7">Hermes / Clarence</text><text x="580" y="92" font-size="9" fill="#f0b47d">coordinates work · submits updates to Reed</text></g>
           <g><rect x="910" y="50" width="200" height="54" rx="6" fill="#111" stroke="#77716a"/><text x="1010" y="73" font-size="12" fill="#f3efe7">External clients</text><text x="1010" y="91" font-size="8" fill="#a9a39a">bounded read or handoff lanes</text></g>
           <g><rect x="50" y="190" width="220" height="55" rx="6" fill="#10150d" stroke="#8da66b"/><text x="160" y="213" font-size="12" fill="#f3efe7">Prompt memory</text><text x="160" y="232" font-size="8" fill="#c9e4a5">stable preferences · working rules</text></g>
           <g><rect x="330" y="190" width="230" height="55" rx="6" fill="#0d1714" stroke="#5fae95"/><text x="445" y="213" font-size="12" fill="#f3efe7">Memory provider</text><text x="445" y="232" font-size="8" fill="#a8daca">prefetch · mirror · stage</text></g>
@@ -184,8 +183,8 @@
           <g><rect x="930" y="190" width="160" height="55" rx="6" fill="#0d1714" stroke="#5fae95"/><text x="1010" y="213" font-size="12" fill="#f3efe7">History search</text><text x="1010" y="232" font-size="8" fill="#a8daca">prior sessions</text></g>
           <g><rect x="50" y="330" width="235" height="72" rx="6" fill="#0d1714" stroke="#5fae95"/><text x="168" y="355" font-size="12" fill="#f3efe7">Memory tools</text><text x="168" y="375" font-size="8" fill="#a8daca">exact · semantic · deep recall</text><text x="168" y="390" font-size="8" fill="#a9a39a">governed writes + retirement</text></g>
           <g><rect x="360" y="330" width="200" height="72" rx="6" fill="#19140a" stroke="#e8b34a"/><text x="460" y="355" font-size="12" fill="#f3efe7">Context graph</text><text x="460" y="375" font-size="8" fill="#f0cf83">entities · facts · relations</text><text x="460" y="390" font-size="8" fill="#a9a39a">read-only prototype</text></g>
-          <g><rect x="630" y="320" width="480" height="90" rx="7" fill="#14111b" stroke="#a98ee3" stroke-width="2"/><text x="870" y="349" font-size="14" fill="#f3efe7">Structured knowledge system</text><text x="870" y="372" font-size="8" fill="#c8b8ef">memories · facts · entities · relations · vault index · corpus</text><text x="870" y="393" font-size="8" fill="#a9a39a">SQLite + four local semantic vector lanes</text></g>
-          <g><rect x="50" y="495" width="230" height="54" rx="6" fill="#0b1518" stroke="#54b4c6"/><text x="165" y="518" font-size="12" fill="#f3efe7">System Wiki</text><text x="165" y="537" font-size="8" fill="#9edce7">human-readable compiled truth</text></g>
+          <g><rect x="630" y="320" width="480" height="90" rx="7" fill="#14111b" stroke="#a98ee3" stroke-width="2"/><text x="870" y="349" font-size="14" fill="#f3efe7">Structured knowledge system</text><text x="870" y="372" font-size="8" fill="#c8b8ef">memories · facts · entities · relations · vault index · corpus</text><text x="870" y="393" font-size="8" fill="#a9a39a">SQLite + four search indexes</text></g>
+          <g><rect x="50" y="495" width="230" height="54" rx="6" fill="#0b1518" stroke="#54b4c6"/><text x="165" y="518" font-size="12" fill="#f3efe7">System Wiki</text><text x="165" y="537" font-size="8" fill="#9edce7">project summaries · decisions · sources</text></g>
           <g><rect x="340" y="495" width="220" height="54" rx="6" fill="#10150d" stroke="#8da66b"/><text x="450" y="518" font-size="12" fill="#f3efe7">Skills</text><text x="450" y="537" font-size="8" fill="#c9e4a5">repeatable procedures</text></g>
           <g><rect x="640" y="495" width="220" height="54" rx="6" fill="#111" stroke="#77716a"/><text x="750" y="518" font-size="12" fill="#f3efe7">Run-state</text><text x="750" y="537" font-size="8" fill="#a9a39a">temporary task continuity</text></g>
           <g><rect x="920" y="495" width="190" height="54" rx="6" fill="#19140a" stroke="#e8b34a"/><text x="1015" y="518" font-size="12" fill="#f3efe7">Corpus staging</text><text x="1015" y="537" font-size="8" fill="#f0cf83">manual promotion path</text></g>
@@ -225,12 +224,12 @@
           <tr><td>Candidate staging</td><td>Holds possible preferences or directives until reviewed.</td><td>Explicit user signals</td><td>Candidate rows only</td><td><span class="badge stage">staging</span></td></tr>
           <tr><td>Session history</td><td>Records conversations, usage, routing, and continuity.</td><td>Hermes runtime</td><td>Every conversation</td><td><span class="badge active">active</span></td></tr>
           <tr><td>History search</td><td>Finds actual prior discussions without pretending transcript text is current truth.</td><td>Session history</td><td>None</td><td><span class="badge support">access</span></td></tr>
-          <tr><td>Structured knowledge</td><td>Canonical machine-queryable facts, memories, entities, relations, indexes, and lifecycle state.</td><td>Memory tools and maintenance</td><td>Clarence-governed paths</td><td><span class="badge active">canonical</span></td></tr>
+          <tr><td>Structured knowledge</td><td>Canonical machine-queryable facts, memories, entities, relations, indexes, and lifecycle state.</td><td>Memory tools and maintenance</td><td>Reed</td><td><span class="badge active">canonical</span></td></tr>
           <tr><td>Memory tools</td><td>Exact lookup, semantic search, deep recall, governed writes, retirement, and feedback.</td><td>Structured knowledge</td><td>Approved operations</td><td><span class="badge active">active</span></td></tr>
           <tr><td>Vector lanes</td><td>Local semantic retrieval across memories, facts, vault notes, and large documents.</td><td>Embedded source rows</td><td>Indexer-managed vectors</td><td><span class="badge active">full coverage</span></td></tr>
           <tr><td>Deep recall</td><td>Combines semantic, lexical, metadata, Wiki, profile, and corpus candidates.</td><td>Multiple retrieval lanes</td><td>Telemetry and feedback</td><td><span class="badge active">active</span></td></tr>
           <tr><td>Context graph</td><td>Answers relationship-first questions over explicit entities and relations.</td><td>Structured knowledge</td><td>None</td><td><span class="badge stage">read-only pilot</span></td></tr>
-          <tr><td>System Wiki</td><td>Human-readable compiled truth: architecture, decisions, source maps, and current state.</td><td>Task intake and review</td><td>Durable synthesis</td><td><span class="badge active">compiled truth</span></td></tr>
+          <tr><td>System Wiki</td><td>Project summaries, decisions and source references.</td><td>Task intake and review</td><td>Durable synthesis</td><td><span class="badge active">active</span></td></tr>
           <tr><td>Vault index</td><td>Makes reviewed notes searchable beside structured memory without pretending they are identical.</td><td>Reviewed notes</td><td>Search index and vectors</td><td><span class="badge active">scheduled</span></td></tr>
           <tr><td>Skills</td><td>Procedural memory for repeatable workflows, verification, and tool use.</td><td>Skill catalog</td><td>Reviewed skill files</td><td><span class="badge active">procedure authority</span></td></tr>
           <tr><td>Run-state</td><td>Temporary task handoff, command receipts, blockers, and next action.</td><td>Current task only</td><td>During substantial work</td><td><span class="badge support">temporary</span></td></tr>
@@ -246,19 +245,19 @@
     <div class="section-head"><span class="section-index">04 · Authority</span><h2>What wins when layers disagree</h2></div>
     <div class="grid-2">
       <div class="card good"><div class="kicker">Source hierarchy</div><h3>Use the narrowest authoritative layer</h3><ul><li>Live services and source code establish runtime truth.</li><li>Prompt memory holds stable preferences and corrections.</li><li>Structured knowledge holds queryable durable state.</li><li>The Wiki holds readable synthesis and design reasoning.</li><li>Skills hold procedures.</li><li>Session history proves what was said.</li><li>Run-state proves what happened during a task.</li></ul></div>
-      <div class="card warn"><div class="kicker">Write hierarchy</div><h3>Clarence remains the gate</h3><ul><li>External clients read or submit handoffs.</li><li>Candidate staging never self-promotes.</li><li>The graph has no write path.</li><li>Hygiene audits propose rather than silently mutate.</li><li>Retrieved material is evidence until verified.</li><li>Public surfaces receive curated snapshots, not private live memory.</li></ul></div>
+      <div class="card warn"><div class="kicker">Write hierarchy</div><h3>Reed reviews and writes memory updates</h3><ul><li>External clients read or submit handoffs.</li><li>Candidate staging never self-promotes.</li><li>The graph has no write path.</li><li>Hygiene audits propose rather than silently mutate.</li><li>Retrieved material is evidence until verified.</li><li>Public surfaces receive curated snapshots, not private live memory.</li></ul></div>
     </div>
   </section>
 
   <section id="retrieval">
-    <div class="section-head"><span class="section-index">05 · Retrieval</span><h2>Six ways to find the right evidence</h2></div>
+    <div class="section-head"><span class="section-index">05 · Retrieval</span><h2>Search and feedback</h2></div>
     <div class="flow">
-      <div class="card"><div class="kicker">Lane 01</div><h3>Exact lookup</h3><p>Known names and identifiers avoid semantic guesswork.</p></div>
-      <div class="card"><div class="kicker">Lane 02</div><h3>Semantic search</h3><p>Local vectors retrieve related memories, facts, notes, and document chunks.</p></div>
-      <div class="card"><div class="kicker">Lane 03</div><h3>Lexical backstop</h3><p>Full-text, title, path, and metadata affinity recover exact evidence vectors miss.</p></div>
-      <div class="card"><div class="kicker">Lane 04</div><h3>Deep recall</h3><p>A bounded candidate pool combines lanes and protects strong exact hits.</p></div>
-      <div class="card"><div class="kicker">Lane 05</div><h3>Relationship recall</h3><p>The graph answers dependency, ownership, and project-membership questions.</p></div>
-      <div class="card"><div class="kicker">Lane 06</div><h3>Feedback</h3><p>Useful and noise ratings create evidence for improving ranking over time.</p></div>
+      <div class="card"><div class="kicker">01</div><h3>Exact lookup</h3><p>Known names and identifiers avoid semantic guesswork.</p></div>
+      <div class="card"><div class="kicker">02</div><h3>Semantic search</h3><p>Local vectors retrieve related memories, facts, notes, and document chunks.</p></div>
+      <div class="card"><div class="kicker">03</div><h3>Lexical backstop</h3><p>Full-text, title, path, and metadata affinity recover exact evidence vectors miss.</p></div>
+      <div class="card"><div class="kicker">04</div><h3>Deep recall</h3><p>A bounded candidate pool combines lanes and protects strong exact hits.</p></div>
+      <div class="card"><div class="kicker">05</div><h3>Relationship recall</h3><p>The graph answers dependency, ownership, and project-membership questions.</p></div>
+      <div class="card"><div class="kicker">06</div><h3>Feedback</h3><p>Useful and noise ratings create evidence for improving ranking over time.</p></div>
     </div>
   </section>
 
@@ -267,7 +266,7 @@
     <div class="grid-2">
       <div class="card good"><div class="kicker">Active core</div><h3>What the system depends on</h3><ul><li>Hermes orchestration</li><li>Prompt memory and session history</li><li>Structured knowledge and local vectors</li><li>System Wiki and skills</li><li>Scheduled indexing and reporting</li></ul></div>
       <div class="card"><div class="kicker">Active support</div><h3>What makes it usable</h3><ul><li>Automatic bounded prefetch</li><li>History search and deep recall</li><li>Vault and corpus indexes</li><li>Hygiene audit and growth monitoring</li><li>Public-safe graph and Pulse surfaces</li></ul></div>
-      <div class="card warn"><div class="kicker">Experimental or staging</div><h3>Useful without being authority</h3><ul><li>Explicit-signal candidate capture</li><li>Context graph pilot</li><li>Manual corpus staging</li><li>Optional reranking path</li><li>Early retrieval-feedback loop</li></ul></div>
+      <div class="card warn"><div class="kicker">Experimental or staging</div><h3>Useful without being authority</h3><ul><li>Explicit-signal candidate capture</li><li>Context graph pilot</li><li>Manual corpus staging</li><li>Early retrieval-feedback loop</li></ul></div>
       <div class="card stop"><div class="kicker">Retired</div><h3>Do not revive by accident</h3><ul><li>The former OpenClaw runtime</li><li>The old default-profile control plane</li><li>Automatic conversation distillation</li><li>The former remote memory replica</li><li>Historical cron piles and hidden routing assumptions</li></ul></div>
     </div>
   </section>
@@ -278,7 +277,7 @@
       <div class="challenge"><strong>Transcript retention</strong><p>Conversation history grows quickly. Retention, checkpoints, and a growth guard now exist; the remaining judgment is how much old transcript detail stays useful before it becomes retrieval noise.</p></div>
       <div class="challenge"><strong>Prompt scarcity</strong><p>Always-injected context is finite. New facts must replace or consolidate older material instead of accumulating forever.</p></div>
       <div class="challenge"><strong>Review debt</strong><p>Hygiene is intentionally proposal-first. The remaining work is reviewing and applying the right proposals without turning maintenance into autonomous deletion.</p></div>
-      <div class="challenge"><strong>Ranking maturity</strong><p>Semantic coverage is complete, but optional reranking remains disabled and the feedback corpus is still young.</p></div>
+      <div class="challenge"><strong>Ranking maturity</strong><p>The July report recorded that a second ranking pass was disabled. In September, a local model went live for read-only deep search. The November snapshot does not establish an improvement in search quality.</p></div>
       <div class="challenge"><strong>Corpus freshness</strong><p>Large-document promotion is manual. That keeps publication deliberate, but it also creates a second freshness clock.</p></div>
       <div class="challenge"><strong>Legacy naming</strong><p>Parts of the durable storage layer still carry names from the previous runtime. The system works, but the namespace can mislead future audits.</p></div>
     </div>
@@ -287,10 +286,10 @@
   <section id="boundary">
     <div class="section-head"><span class="section-index">08 · Public boundary</span><h2>What this report leaves out</h2></div>
     <div class="boundary"><p>This is a curated architecture report. It excludes private memory text, personal profile content, conversation excerpts, work-item titles, filesystem locations, network topology, credentials, operational thresholds, precise activity times, and writable remote interfaces. The point is to show the design without publishing the operating record.</p></div>
-    <div class="links"><a class="button" href="/portfolio/clarence">Read the Clarence case study</a><a class="button" href="/lab/pulse">Open public-safe Pulse</a><a class="button" href="/clarence-graph/">Explore the knowledge graph</a></div>
+    <div class="links"><a class="button" href="/portfolio/clarence">Read the Clarence case study</a><a class="button" href="/lab/pulse">Open the system snapshot</a><a class="button" href="/clarence-graph/">Explore the knowledge graph</a></div>
   </section>
 
-  <footer><p>Designed and maintained by James Dishman. Public-facing agent name: Clarence. Snapshot reviewed November 13, 2026.</p></footer>
+  <footer><p>AI assisted with writing and code. First published July 15, 2026. The previous architecture snapshot was dated August 25, 2026.</p></footer>
 </div>
 </body>
 </html>

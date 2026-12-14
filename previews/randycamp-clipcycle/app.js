@@ -95,10 +95,9 @@ function imageUrl(art, width = 1200) {
   return `${IIIF_BASE}/${art.image_id}/full/${width},/0/default.jpg`;
 }
 
-function randomLocalArtUrl() {
+function randomLocalArt() {
   const local = fallbackArt.filter((art) => art.local_url);
-  if (!local.length) return '';
-  return choice(local).local_url;
+  return local.length ? choice(local) : null;
 }
 
 function compactArt(row) {
@@ -238,7 +237,8 @@ function applyModulation(mod) {
     stage.dataset.modId = mod.id;
   }
   renderRoboLayer(mod);
-  modulatorEl.textContent = `API ghost: ${mod.source} seed ${mod.id} · robohash · tempo ${mod.tempo.toFixed(2)} · density ${mod.density.toFixed(2)} · glitch ${mod.glitch.toFixed(2)}`;
+  const settingsSource = mod.source === 'fakerapi' ? 'Live settings from FakerAPI' : 'Settings from the local fallback';
+  modulatorEl.textContent = `${settingsSource} · tempo ${mod.tempo.toFixed(2)} · density ${mod.density.toFixed(2)} · glitch ${mod.glitch.toFixed(2)}`;
 }
 
 function robohashUrl(seed, setName, size = 700) {
@@ -337,6 +337,7 @@ function renderArtLayer() {
   const count = Math.max(5, Math.min(13, Math.round(lerp(ART_CARD_COUNT - 3, ART_CARD_COUNT + 4, currentMod.density))));
   activeArt = shuffle(pool).slice(0, count);
   artLayer.replaceChildren();
+  creditEl.textContent = '';
   activeArt.forEach((art, index) => {
     const card = document.createElement('figure');
     card.className = 'art-card';
@@ -346,18 +347,24 @@ function renderArtLayer() {
     img.loading = 'eager';
     img.decoding = 'async';
     img.alt = '';
+    let displayedArt = art;
+    img.onload = () => {
+      if (index !== 0 || !card.isConnected) return;
+      const { title, artist, date, local_url: localUrl } = displayedArt;
+      const source = localUrl ? 'Local fallback image' : 'Live image';
+      creditEl.textContent = `${title}, ${artist}${date ? `, ${date}` : ''}. Art Institute of Chicago. ${source}.`;
+    };
     img.onerror = () => {
-      const fallback = randomLocalArtUrl();
-      if (fallback && img.src !== new URL(fallback, window.location.href).href) {
-        img.src = fallback;
-      }
+      const fallback = randomLocalArt();
+      if (!fallback || img.src === new URL(fallback.local_url, document.baseURI).href) return;
+      img.onerror = null;
+      displayedArt = fallback;
+      img.src = fallback.local_url;
     };
     img.src = imageUrl(art, index < 4 ? 1400 : 900);
     card.append(img);
     artLayer.append(card);
   });
-  const lead = activeArt[0];
-  creditEl.textContent = lead ? `Art layer: ${lead.title}, ${lead.artist}${lead.date ? `, ${lead.date}` : ''}. Images from Art Institute of Chicago public API.` : '';
 }
 
 async function refreshArtFromApi() {
@@ -483,7 +490,7 @@ async function boot() {
   await loadArtFallback();
   await loadGhostFallback();
   applyModulation(modulationFromPerson(personFromFallback('local-seed')));
-  statusEl.textContent = 'generated clips loaded. API ghost layer warming up.';
+  statusEl.textContent = 'Generated clips loaded. Starting playback.';
   startButton.addEventListener('click', startPlayback);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) startPlayback();

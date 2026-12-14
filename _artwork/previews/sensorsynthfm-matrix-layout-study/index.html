@@ -1119,9 +1119,9 @@
   <main class="shell">
     <header class="page-head">
       <div>
-        <p class="eyebrow">SensorSynthFM • layout decision prototype</p>
+        <p class="eyebrow">SensorSynthFM • July 2026 layout study</p>
         <h1>Put the matrix first.</h1>
-        <p class="dek">A bounded comparison of the verified <code>c5d3472</code> composition and one revision. This tests hierarchy, touch density, route editing, and use of the right rail. It does not change the app.</p>
+        <p class="dek">Compare the July 15, 2026 layout (<code>c5d3472</code>) with a proposed revision. This browser study compares the space for routes, touch targets, the route editor, and the right rail.</p>
       </div>
       <aside class="status-block" aria-label="Prototype status">
         <strong>Design study only</strong>
@@ -1132,24 +1132,24 @@
 
     <div class="study-controls">
       <div class="segmented" role="group" aria-label="Choose prototype view">
-        <button type="button" data-view="current" aria-pressed="false">Current</button>
+        <button type="button" data-view="current" aria-pressed="false">July 2026 baseline</button>
         <button type="button" data-view="proposed" aria-pressed="true">Revision</button>
         <button type="button" data-view="compare" aria-pressed="false">Compare</button>
       </div>
-      <div class="study-note">Revision mode is interactive • select a matrix cell, drag, nudge, reset, or switch hands</div>
+      <div class="study-note">July 2026 browser study • In Revision, select a matrix cell, drag, nudge, reset, or switch hands.</div>
     </div>
 
     <section class="prototype-area" aria-label="SensorSynthFM layout prototype">
       <div class="screen-frame" data-panel="current" hidden>
         <div class="screen current-screen" data-scale-screen>
           <div class="app-bar">
-            <div class="app-title"><strong>SENSOR FM</strong><span>Current c5d3472 reconstruction</span></div>
+            <div class="app-title"><strong>SENSOR FM</strong><span>July 15 layout reconstruction</span></div>
             <div class="transport-status">Stopped</div>
             <div class="top-actions"><button class="app-action" type="button">PLAY</button></div>
           </div>
           <div class="workspace">
             <aside class="context-rail">
-              <div class="section-title"><span>Context + FM</span><span>Current</span></div>
+              <div class="section-title"><span>Context + FM</span><span>July 15 baseline</span></div>
               <div class="panel scene-panel">
                 <div class="scene-status"><strong>SCENE FINGERPRINT</strong><span>NO SEED</span></div>
                 <button class="listen-button" type="button">LISTEN 4S</button>
@@ -1172,7 +1172,7 @@
             <section class="matrix-workspace">
               <div class="panel current-matrix-panel">
                 <div class="section-title"><span>Modulation matrix</span><span>4 of 9 sources • swipe</span></div>
-                <div class="current-grid" aria-label="Current matrix reconstruction">
+                <div class="current-grid" aria-label="July 15 matrix reconstruction">
                   <div class="grid-corner">Target / source</div>
                   <div class="source-head">Accel mag<div class="source-meter" style="--activity:100%;--source-color:var(--orange)"></div></div>
                   <div class="source-head">Mic amp<div class="source-meter" style="--activity:14%;--source-color:var(--green)"></div></div>
@@ -1277,7 +1277,7 @@
       <div class="screen-frame" data-panel="compare" hidden>
         <div class="comparison-grid">
           <article class="compare-card">
-            <div class="compare-card-head"><span>Current reconstruction</span><span>c5d3472</span></div>
+            <div class="compare-card-head"><span>July 15 reconstruction</span><span>c5d3472</span></div>
             <div class="compare-stage" data-compare-stage="current"></div>
           </article>
           <article class="compare-card">
@@ -1288,13 +1288,13 @@
       </div>
     </section>
 
-    <p class="prototype-boundary">Comparison note: the current side is a layout reconstruction from the verified source and 1210 × 834 geometry receipt. XCTest exported the available screenshot with unusable orientation metadata, so it is preserved as evidence rather than presented as a clean landscape capture.</p>
+    <p class="prototype-boundary">The exported XCTest screenshot had incorrect orientation metadata. The July 15 layout was reconstructed from the source at its recorded size of 1210 × 834 points. The screenshot remains part of the original record.</p>
 
     <section class="review-grid">
       <article class="review-panel">
         <h2>What this revision changes</h2>
         <ul class="change-list">
-          <li><strong>Matrix density</strong><span>All nine current sensor sources appear in aligned columns. Target rows stay readable and each route cell remains at least 56 points.</span></li>
+          <li><strong>Matrix density</strong><span>All nine July sources appear in aligned columns. Target rows stay readable and each route cell is at least 56 points.</span></li>
           <li><strong>Route editing</strong><span>The selected route stays directly below the matrix. The bipolar control uses the full flexible width and keeps a visible center.</span></li>
           <li><strong>Reset without ZERO</strong><span>The signed amount becomes the 48-point reset target. The separate full-width ZERO bar disappears.</span></li>
           <li><strong>Secondary rail</strong><span>Scene, base/live context, handedness, and diagnostics stop competing with the routing surface.</span></li>
@@ -1310,7 +1310,7 @@
         <details>
           <summary>Evidence and boundaries</summary>
           <ul class="evidence-list">
-            <li>Current candidate: <code>c5d3472</code>, clean local branch.</li>
+            <li>July 15 build: <code>c5d3472</code>.</li>
             <li>Recorded validation: 20 of 20 Xcode tests, generic iOS build, simulator geometry, physical signing, install, launch, and error-free startup.</li>
             <li>Preserved feedback: space use poor, ZERO wastes space, plus/minus order must reverse, grid should become more Ableton-like over time.</li>
             <li>Not tested here: physical dexterity, haptics, bottom gesture avoidance, audio behavior, or Swift feasibility.</li>

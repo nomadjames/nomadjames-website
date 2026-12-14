@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta name="robots" content="noindex"><base href="/building/focus-reader/dashboard/" target="_top"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Focus Reader reading dashboard prototype | James Dishman</title>
-<meta name="description" content="Clickable prototype of a reading dashboard for Focus Reader, built from one reader’s own reading log.">
+<meta name="description" content="Clickable prototype of the Focus Reader dashboard, built from my reading log. Quiz feedback and instructor sharing are simulated.">
 <link rel="canonical" href="https://nomadjames.com/building/focus-reader/dashboard/">
 <meta name="robots" content="noindex">
 <style>
@@ -90,7 +90,7 @@ footer svg{position:absolute;left:0;right:0;bottom:0;pointer-events:none}
   <div class="card">
    <h2>1 · Coverage <span class="tag">19 of 24 body pages marked or visited</span></h2>
    <div class="pages" id="pages"></div>
-   <div class="legend"><span><i style="background:var(--or)"></i>engaged: 3+ highlights or 2+ min</span><span><i style="background:#8a5a2c"></i>light: 1–2 highlights</span><span><i style="background:repeating-linear-gradient(135deg,#3a4250 0 3px,#2a303b 3px 6px)"></i>skimmed: under 1 min, no marks</span><span><i style="background:#1f252f"></i>no marks</span><span><i style="border:2px solid var(--ok)"></i>checked by a question</span></div>
+   <div class="legend"><span><i style="background:var(--or)"></i>engaged: 3+ highlights or 2+ min</span><span><i style="background:#8a5a2c"></i>light: 1–2 highlights</span><span><i style="background:repeating-linear-gradient(135deg,#3a4250 0 3px,#2a303b 3px 6px)"></i>skimmed: under 1 min, no marks</span><span><i style="background:#1f252f"></i>no marks</span><span><i style="border:2px solid var(--ok)"></i>checked in the example quiz</span></div>
    <div class="tip" id="tip">Tap a page for its numbers.</div>
    <p class="limit"><b>Limit:</b> shows where the reader went and what they marked. Understanding needs a separate check. Pages read before the log began (Nov 7, 11:35) count only if highlighted.</p>
   </div>
@@ -118,22 +118,22 @@ footer svg{position:absolute;left:0;right:0;bottom:0;pointer-events:none}
 
  <aside class="ai" id="ai">
   <div id="v-flag">
-   <div class="hd"><b>5 · Flag card</b><span class="chip">AI · on this device</span></div>
+   <div class="hd"><b>5 · Flag card</b><span class="chip">example AI flag</span></div>
    <div class="fr" style="margin-top:12px"><div class="tag">Saw</div><p>11.8 min and 6 visits on p. 18. Half a minute on p. 22 with no highlights. Methods (pp. 6–9): 1 highlight.</p></div>
    <div class="fr" style="margin-top:10px"><div class="tag">Infers</div><p>Framework section read closely. Methods and Conclusion skimmed.</p></div>
    <div class="fr cant" style="margin-top:10px"><div class="tag">Can’t see</div><p>Whether any of it stuck, and why a page was skimmed. The reader may have been told to skip it.</p></div>
-   <div class="fr" style="margin-top:10px"><div class="tag">Your call</div><p>Check yourself, find more to read, dismiss the flag, or send a summary.</p></div>
-   <div class="btns"><button class="btn primary" data-go="v-quiz">Check me on the gaps (3 questions)</button><button class="btn" data-go="v-list">Reading list for the gaps</button><button class="btn" data-go="v-rcpt">Send a summary to my instructor</button><button class="btn" id="dismiss">Dismiss: I skipped these on purpose</button></div>
+   <div class="fr" style="margin-top:10px"><div class="tag">Your call</div><p>Try the example quiz, see the reading list, preview a summary, or dismiss the flag.</p></div>
+   <div class="btns"><button class="btn primary" data-go="v-quiz">Try the example quiz (3 questions)</button><button class="btn" data-go="v-list">Reading list for the gaps</button><button class="btn" data-go="v-rcpt">Preview an instructor summary</button><button class="btn" id="dismiss">Dismiss: I skipped these on purpose</button></div>
   </div>
 
   <div id="v-quiz" class="hidden">
    <button class="back" data-go="v-flag">‹ Flag card</button>
-   <div class="hd" style="margin-top:6px"><b>Check me on the gaps</b><span class="chip">made from the pages</span></div>
-   <div class="q"><p>The review started with a database search and kept only some studies. How many did it keep, and from which years?</p><div class="src">Cabral et al. pp. 6–9 · Methods</div><textarea placeholder="Answer in your own words"></textarea><div class="fb hidden">Matches the text: 21 studies, 2013–2024. Page 7 marked as checked.</div></div>
-   <div class="q"><p>Of those studies, how many actually used AI or machine learning?</p><div class="src">Cabral et al. p. 12</div><textarea placeholder="Answer in your own words"></textarea><div class="fb hidden">Matches: 10 of 21. Page 12 marked as checked.</div></div>
-   <div class="q"><p>What does the conclusion say most studies measured, and what did they leave out?</p><div class="src">Cabral et al. pp. 22–23 · Conclusion</div><textarea placeholder="Answer in your own words"></textarea><div class="fb hidden">Matches: model accuracy and F1 score; few measured learning gains or motivation. Page 22 marked as checked.</div></div>
-   <button class="btn primary" id="check">Check my answers</button>
-   <p class="limit"><b>Limit:</b> the AI compares your words with the page. It can be wrong. You can overrule any result.</p>
+   <div class="hd" style="margin-top:6px"><b>Check me on the gaps</b><span class="chip">example quiz</span></div>
+   <p class="limit">The demo shows preset answers. It does not assess or send what you type.</p>
+   <div class="q"><p id="question-1">The review started with a database search and kept only some studies. How many did it keep, and from which years?</p><div class="src">Cabral et al. pp. 6–9 · Methods</div><textarea aria-labelledby="question-1" placeholder="Answer in your own words"></textarea><div class="fb hidden">Example answer: 21 studies, 2013–2024.</div></div>
+   <div class="q"><p id="question-2">Of those studies, how many actually used AI or machine learning?</p><div class="src">Cabral et al. p. 12</div><textarea aria-labelledby="question-2" placeholder="Answer in your own words"></textarea><div class="fb hidden">Example answer: 10 of 21.</div></div>
+   <div class="q"><p id="question-3">What does the conclusion say most studies measured, and what did they leave out?</p><div class="src">Cabral et al. pp. 22–23 · Conclusion</div><textarea aria-labelledby="question-3" placeholder="Answer in your own words"></textarea><div class="fb hidden">Example answer: model accuracy and F1 score; few measured learning gains or motivation.</div></div>
+   <button class="btn primary" id="check">Show example answers</button>
   </div>
 
   <div id="v-list" class="hidden">
@@ -150,19 +150,18 @@ footer svg{position:absolute;left:0;right:0;bottom:0;pointer-events:none}
 
   <div id="v-rcpt" class="hidden">
    <button class="back" data-go="v-flag">‹ Flag card</button>
-   <div class="hd" style="margin-top:6px"><b>Summary for your instructor</b><span class="chip">you choose what goes</span></div>
-   <div class="rcpt">Module 3 · Cabral et al. (2025)<br>19 of 24 body pages marked or visited<br>3 of 3 gap questions answered
+   <div class="hd" style="margin-top:6px"><b>Instructor summary</b><span class="chip">example</span></div>
+   <div class="rcpt">Module 3 · Cabral et al. (2025)<br>19 of 24 body pages marked or visited<br>Example quiz result: 3 of 3 questions answered
     <label><input type="checkbox" checked> Coverage summary</label>
     <label><input type="checkbox" checked> Question results</label>
     <label><input type="checkbox"> Time on each page</label>
     <label><input type="checkbox"> My highlights and notes</label>
    </div>
-   <button class="btn primary">Send summary</button>
-   <p class="limit"><b>Privacy:</b> nothing leaves this device unless you send it. The instructor sees only what you tick.</p>
+   <p class="limit">The proposed summary would include only the fields the reader chooses. This demo sends nothing to an instructor.</p>
   </div>
  </aside>
 </main>
-<footer><span>Prototype · data: James Dishman’s Focus Reader log, iPad, Nov 6–7, 2026</span><span>log stays on this device</span></footer>
+<footer><span>Prototype · based on my Focus Reader log, iPad, Nov 6–7, 2026</span></footer>
 </div>
 <script>
 const MIN={16:.2,17:7.7,18:11.8,19:2.5,20:2.2,21:2.6,22:.5,23:2.6,24:.4};
@@ -185,7 +184,7 @@ const ret=document.getElementById('ret');
 Object.entries(VIS).filter(([p,v])=>v>=3).sort((a,b)=>b[1]-a[1]).forEach(([p,v])=>ret.insertAdjacentHTML('beforeend',`<span>p. ${p}<span class="dots">${'<i></i>'.repeat(v)}</span></span><span class="v">${v} visits</span>`));
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{['v-flag','v-quiz','v-list','v-rcpt'].forEach(id=>document.getElementById(id).classList.toggle('hidden',id!==b.dataset.go))});
 document.getElementById('check').onclick=()=>{document.querySelectorAll('.fb').forEach(f=>f.classList.remove('hidden'));[7,12,22].forEach(p=>document.querySelector(`.pg[data-p="${p}"]`).classList.add('checked'))};
-document.getElementById('dismiss').onclick=e=>{e.target.textContent='Dismissed. The log keeps the pages; the flag is gone.'};
+document.getElementById('dismiss').onclick=e=>{e.target.textContent='Dismissal simulated. The example stays on screen.'};
 window.state=(s)=>{document.querySelector(`[data-go="${s}"]`)?.click()};
 </script>
 </body></html>
