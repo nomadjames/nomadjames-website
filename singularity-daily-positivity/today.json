@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "stories": [
     {
-      "title": "AI for science newsletter - December 2026",
-      "source": "AI for Science (Substack)",
-      "url": "https://aiscience.substack.com/p/ai-for-science-newsletter-december",
-      "synopsis": "Anthropic's biology team, working with Claude, has helped work out the structure of a protein encoded by a virus that infects bacteria. The team reports cutting the time needed to purify the particles from three days to an hour and a half. The same roundup describes a Shanghai Jiao Tong University lab where an AI system coordinated over 20 types of instruments across more than 11,000 steps.",
+      "title": "Meta AI Glasses assist with accessibility",
+      "source": "CTV News",
+      "url": "https://www.ctvnews.ca/kitchener/article/meta-ai-glasses-assist-with-accessibility/",
+      "synopsis": "In Waterloo Region, KW AccessAbility received funding for 24 Meta AI Glasses and gave them to members who are legally blind. The glasses process what's in front of the wearer and relay it through speakers. One user says she can now read aisle signs and come home from a grocery run with what she actually meant to buy.",
+      "image": "https://www.ctvnews.ca/resizer/v2/SD5HKB5UVRBDHBIOKYWXSDITYA.jpg?smart=true&auth=7e237e75e4408d946758715d5180a8834cb8f95d5723c027cd4751155c0675d2&width=1200&height=630",
+      "category": "Accessibility",
+      "emoji": "👓"
+    },
+    {
+      "title": "GES urges teachers to embrace AI without abandoning professional judgment",
+      "source": "GhanaWeb",
+      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/GES-urges-teachers-to-embrace-AI-without-abandoning-professional-judgment-2065268",
+      "synopsis": "Ghana launched the Experience AI Ghana programme on December 9, 2026, supported by the Raspberry Pi Foundation. It is designed to give teachers the knowledge and skills to teach AI in schools. Officials say AI should empower teachers, helping with lesson plans and learning materials, while students learn about both its benefits and its risks.",
       "image": null,
+      "category": "Education",
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "title": "UI researchers prove 56-year old math conjecture with AI",
+      "source": "The Daily Illini",
+      "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/",
+      "synopsis": "Two scientists at the University of Illinois's National Center for Supercomputing Applications, Ayan Mitra and Phuong Cao, proved Donald Saari's conjecture on the Four-Body Problem in early December. The conjecture was officially published in 1970. They used AI models including Codex, Google Antigravity and Claude Code. It's a cheerful example of people and AI working together on a puzzle that stood for 56 years.",
+      "image": "https://dailyillini.com/wp-content/uploads/2026/12/UI-Math-Team-Elyanna-1200x800.png",
       "category": "Science",
-      "emoji": "🔬"
-    },
-    {
-      "title": "10-minute brief, December 12, 2026: Workers AI - Introducing",
-      "source": "Daily brief (rclabs)",
-      "url": "https://daily.rclabs.in/d/2026-12-12",
-      "synopsis": "Google DeepMind unveiled two research models, CANOS-PST and CANOS-Switch, that can find ways to reroute electricity around overloaded power lines in milliseconds. They do it using the transformers and switches the grid already has. It's a promising step toward keeping the lights on more smoothly.",
-      "image": "https://daily.rclabs.in/og/d/2026-12-12.png",
-      "category": "Everyday life",
-      "emoji": "💡"
-    },
-    {
-      "title": "12 December 2026: Daily AI News Updates (OSU neuroscience and robotics safety item)",
-      "source": "AI Universe Journal",
-      "url": "https://aiuniversejournal.org/issues/2026-12-12/",
-      "synopsis": "Oklahoma State University researchers are blending neuroscience and robotics to improve safety in high-risk environments. The item appears in the Dec 12 roundup, which links to the university's own news post. It's a hopeful example of research aimed at protecting people who work in dangerous settings.",
-      "image": "https://aiuniversejournal.org/issues/2026-12-12/og.jpg",
-      "category": "Safety",
-      "emoji": "🦺"
+      "emoji": "🧮"
     }
   ]
 }

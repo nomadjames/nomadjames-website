@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "stories": [
+    {
+     "title": "Meta AI Glasses assist with accessibility",
+     "source": "CTV News",
+     "url": "https://www.ctvnews.ca/kitchener/article/meta-ai-glasses-assist-with-accessibility/",
+     "synopsis": "In Waterloo Region, KW AccessAbility received funding for 24 Meta AI Glasses and gave them to members who are legally blind. The glasses process what's in front of the wearer and relay it through speakers. One user says she can now read aisle signs and come home from a grocery run with what she actually meant to buy.",
+     "image": "https://www.ctvnews.ca/resizer/v2/SD5HKB5UVRBDHBIOKYWXSDITYA.jpg?smart=true&auth=7e237e75e4408d946758715d5180a8834cb8f95d5723c027cd4751155c0675d2&width=1200&height=630",
+     "category": "Accessibility",
+     "emoji": "👓"
+    },
+    {
+     "title": "GES urges teachers to embrace AI without abandoning professional judgment",
+     "source": "GhanaWeb",
+     "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/GES-urges-teachers-to-embrace-AI-without-abandoning-professional-judgment-2065268",
+     "synopsis": "Ghana launched the Experience AI Ghana programme on December 9, 2026, supported by the Raspberry Pi Foundation. It is designed to give teachers the knowledge and skills to teach AI in schools. Officials say AI should empower teachers, helping with lesson plans and learning materials, while students learn about both its benefits and its risks.",
+     "image": null,
+     "category": "Education",
+     "emoji": "🧑‍🏫"
+    },
+    {
+     "title": "UI researchers prove 56-year old math conjecture with AI",
+     "source": "The Daily Illini",
+     "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/",
+     "synopsis": "Two scientists at the University of Illinois's National Center for Supercomputing Applications, Ayan Mitra and Phuong Cao, proved Donald Saari's conjecture on the Four-Body Problem in early December. The conjecture was officially published in 1970. They used AI models including Codex, Google Antigravity and Claude Code. It's a cheerful example of people and AI working together on a puzzle that stood for 56 years.",
+     "image": "https://dailyillini.com/wp-content/uploads/2026/12/UI-Math-Team-Elyanna-1200x800.png",
+     "category": "Science",
+     "emoji": "🧮"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "stories": [
     {
