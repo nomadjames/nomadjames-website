@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "stories": [
     {
-      "title": "Meta AI Glasses assist with accessibility",
-      "source": "CTV News",
-      "url": "https://www.ctvnews.ca/kitchener/article/meta-ai-glasses-assist-with-accessibility/",
-      "synopsis": "In Waterloo Region, KW AccessAbility received funding for 24 Meta AI Glasses and gave them to members who are legally blind. The glasses process what's in front of the wearer and relay it through speakers. One user says she can now read aisle signs and come home from a grocery run with what she actually meant to buy.",
-      "image": "https://www.ctvnews.ca/resizer/v2/SD5HKB5UVRBDHBIOKYWXSDITYA.jpg?smart=true&auth=7e237e75e4408d946758715d5180a8834cb8f95d5723c027cd4751155c0675d2&width=1200&height=630",
-      "category": "Accessibility",
-      "emoji": "👓"
-    },
-    {
-      "title": "GES urges teachers to embrace AI without abandoning professional judgment",
-      "source": "GhanaWeb",
-      "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/GES-urges-teachers-to-embrace-AI-without-abandoning-professional-judgment-2065268",
-      "synopsis": "Ghana launched the Experience AI Ghana programme on December 9, 2026, supported by the Raspberry Pi Foundation. It is designed to give teachers the knowledge and skills to teach AI in schools. Officials say AI should empower teachers, helping with lesson plans and learning materials, while students learn about both its benefits and its risks.",
+      "title": "After her daughter's rare diagnosis, a mom helped build an AI tool for families",
+      "source": "KXAN",
+      "url": "https://kxan.com/news/after-her-daughters-rare-diagnosis-a-mom-helped-build-an-ai-tool-for-families",
+      "synopsis": "A mother's search for help after her infant daughter's rare genetic diagnosis grew into Ari, an AI assistant that works by text message. It helps families log symptoms, prepare questions for specialists and draft appeals when insurers deny coverage, and it asks permission before sending a message or submitting a form for them. Ari is free for patients and caregivers.",
       "image": null,
-      "category": "Education",
-      "emoji": "🧑‍🏫"
+      "category": "Medicine",
+      "emoji": "💜"
     },
     {
-      "title": "UI researchers prove 56-year old math conjecture with AI",
-      "source": "The Daily Illini",
-      "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/",
-      "synopsis": "Two scientists at the University of Illinois's National Center for Supercomputing Applications, Ayan Mitra and Phuong Cao, proved Donald Saari's conjecture on the Four-Body Problem in early December. The conjecture was officially published in 1970. They used AI models including Codex, Google Antigravity and Claude Code. It's a cheerful example of people and AI working together on a puzzle that stood for 56 years.",
-      "image": "https://dailyillini.com/wp-content/uploads/2026/12/UI-Math-Team-Elyanna-1200x800.png",
-      "category": "Science",
-      "emoji": "🧮"
+      "title": "UTA leads global AI effort to help farmers",
+      "source": "University of Texas at Arlington News Center",
+      "url": "https://www.uta.edu/news/news-releases/2026/12/09/uta-leads-global-ai-effort-to-help-farmers",
+      "synopsis": "Researchers at UT Arlington are leading a global effort to put AI-powered tools in farmers' hands. These include sensors that spot water stress in plants, a phone camera attachment that can detect rice diseases before farmers can see them, and an AI assistant that answers questions in farmers' own languages and cites its sources. The project will also train local researchers, farm advisers and students so communities can keep using the tools.",
+      "image": "https://cdn.prod.web.uta.edu/-/media/project/website/news/releases/2026/12/sarc-main.jpg?revision=75b93ea4-3dc9-4cd7-8a52-b56bdabd4cec",
+      "category": "Everyday life",
+      "emoji": "🌾"
+    },
+    {
+      "title": "South Dakota universities would have to incorporate AI into degree programs",
+      "source": "KVRR",
+      "url": "https://www.kvrr.com/news/education/south-dakota-universities-would-have-to-incorporate-ai-into-degree-programs/article_e7d773d3-a8f4-426c-ba45-816a3974c9fb.html",
+      "synopsis": "South Dakota's higher-education board approved a new University of South Dakota master's and education specialist degree in artificial intelligence and education. It is aimed at K-12 educators, administrators and college faculty who want to learn how AI fits into teaching. The university's provost called it the first AI-focused program in a South Dakota school of education, answering school districts that want help preparing for AI in the classroom.",
+      "image": "https://bloximages.chicago2.vip.townnews.com/kvrr.com/content/tncms/assets/v3/editorial/e/8f/e8f1a539-584a-42a2-b3d6-46fd995dd6ee/6b1b28ed38c1a.image.jpg?crop=1536%2C806%2C0%2C59&resize=1200%2C630&order=crop%2Cresize",
+      "category": "Education",
+      "emoji": "🎓"
     }
   ]
 }

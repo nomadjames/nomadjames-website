@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-15",
+   "stories": [
+    {
+     "title": "After her daughter's rare diagnosis, a mom helped build an AI tool for families",
+     "source": "KXAN",
+     "url": "https://kxan.com/news/after-her-daughters-rare-diagnosis-a-mom-helped-build-an-ai-tool-for-families",
+     "synopsis": "A mother's search for help after her infant daughter's rare genetic diagnosis grew into Ari, an AI assistant that works by text message. It helps families log symptoms, prepare questions for specialists and draft appeals when insurers deny coverage, and it asks permission before sending a message or submitting a form for them. Ari is free for patients and caregivers.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "💜"
+    },
+    {
+     "title": "UTA leads global AI effort to help farmers",
+     "source": "University of Texas at Arlington News Center",
+     "url": "https://www.uta.edu/news/news-releases/2026/12/09/uta-leads-global-ai-effort-to-help-farmers",
+     "synopsis": "Researchers at UT Arlington are leading a global effort to put AI-powered tools in farmers' hands. These include sensors that spot water stress in plants, a phone camera attachment that can detect rice diseases before farmers can see them, and an AI assistant that answers questions in farmers' own languages and cites its sources. The project will also train local researchers, farm advisers and students so communities can keep using the tools.",
+     "image": "https://cdn.prod.web.uta.edu/-/media/project/website/news/releases/2026/12/sarc-main.jpg?revision=75b93ea4-3dc9-4cd7-8a52-b56bdabd4cec",
+     "category": "Everyday life",
+     "emoji": "🌾"
+    },
+    {
+     "title": "South Dakota universities would have to incorporate AI into degree programs",
+     "source": "KVRR",
+     "url": "https://www.kvrr.com/news/education/south-dakota-universities-would-have-to-incorporate-ai-into-degree-programs/article_e7d773d3-a8f4-426c-ba45-816a3974c9fb.html",
+     "synopsis": "South Dakota's higher-education board approved a new University of South Dakota master's and education specialist degree in artificial intelligence and education. It is aimed at K-12 educators, administrators and college faculty who want to learn how AI fits into teaching. The university's provost called it the first AI-focused program in a South Dakota school of education, answering school districts that want help preparing for AI in the classroom.",
+     "image": "https://bloximages.chicago2.vip.townnews.com/kvrr.com/content/tncms/assets/v3/editorial/e/8f/e8f1a539-584a-42a2-b3d6-46fd995dd6ee/6b1b28ed38c1a.image.jpg?crop=1536%2C806%2C0%2C59&resize=1200%2C630&order=crop%2Cresize",
+     "category": "Education",
+     "emoji": "🎓"
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "stories": [
     {
