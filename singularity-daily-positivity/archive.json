@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "stories": [
+    {
+     "title": "Lakshadweep students to get Kerala's AI-enabled entrance coaching programme",
+     "source": "SocialNews.XYZ",
+     "url": "https://www.socialnews.xyz/2026/12/15/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme",
+     "synopsis": "Students on all nine inhabited islands of Lakshadweep can now use an AI-enabled entrance coaching programme called Mukulam, which was developed in Kerala. The Kerala government's education enterprise, KITE, extended it to the islands, and Kerala's General Education Minister opened it online on Tuesday. A training programme for teachers was launched alongside it.",
+     "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/15/202612154048443.jpg",
+     "category": "Education",
+     "emoji": "🎓"
+    },
+    {
+     "title": "How scientists really use AI, according to new data",
+     "source": "Google (The Keyword blog)",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+     "synopsis": "Researchers from Google, Google DeepMind and MIT FutureTech studied over 1 million scientific AI interactions and surveyed more than 1,600 scientists. Nearly 4 in 5 scientists using AI report saving time, an average of 8 hours a week, and say they put most of it back into research. Scientists also report gains in cross-disciplinary insights (74%) and more ambitious goals (69%).",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.width-1300.png",
+     "category": "Science",
+     "emoji": "🔬"
+    },
+    {
+     "title": "UC San Diego Health leads effort to ensure AI provides safe heart failure treatments",
+     "source": "AI Universe Journal",
+     "url": "https://aiuniversejournal.org/issues/2026-12-15/",
+     "synopsis": "UC San Diego Health is leading an effort to make sure AI provides safe treatments for people with heart failure. Putting patient safety first as AI enters cardiology care is a reassuring step for anyone relying on these tools.",
+     "image": "https://aiuniversejournal.org/issues/2026-12-15/og.jpg",
+     "category": "Medicine",
+     "emoji": "❤️"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "stories": [
     {
