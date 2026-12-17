@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stories": [
     {
-      "title": "Lakshadweep students to get Kerala's AI-enabled entrance coaching programme",
-      "source": "SocialNews.XYZ",
-      "url": "https://www.socialnews.xyz/2026/12/15/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme",
-      "synopsis": "Students on all nine inhabited islands of Lakshadweep can now use an AI-enabled entrance coaching programme called Mukulam, which was developed in Kerala. The Kerala government's education enterprise, KITE, extended it to the islands, and Kerala's General Education Minister opened it online on Tuesday. A training programme for teachers was launched alongside it.",
-      "image": "https://s3.socialnews.xyz/wp-content/uploads/2026/12/15/202612154048443.jpg",
+      "title": "Oregon teen builds AI drought predictor, earns Barron Prize runner-up",
+      "source": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/oregon-teen-builds-ai-drought-predictor-earns-barron-prize-runner-up/tldr",
+      "synopsis": "After watching local farms struggle with drought, 16-year-old Andrew Ma taught himself machine learning and built ADAPT, an AI tool that gives small farmers early warnings of dry spells. It predicts drought with up to 93% accuracy, and he worked closely with farmers and Portland State University to shape it. His work earned him a runner-up spot for the 2026 Gloria Barron Prize for Young Heroes, and he is now working toward a 100-unit pilot in drought-prone areas.",
+      "image": null,
+      "category": "Environment",
+      "emoji": "🌾"
+    },
+    {
+      "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+      "source": "The Hechinger Report",
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "synopsis": "A new study offers the first large-scale evidence that AI tools for teachers are associated with better student learning. Two years after a district adopted a chatbot that helps teachers generate lessons, quizzes and worksheets, math and reading achievement had improved almost 0.07 standard deviations more than in districts without one. Teachers often used the tool to adapt materials for students with different ability levels, including English learners and students with disabilities.",
+      "image": "https://hechingerreport.org/wp-content/uploads/2026/12/proof-ai-teach-tool-scaled.jpg",
       "category": "Education",
-      "emoji": "🎓"
+      "emoji": "🍎"
     },
     {
-      "title": "How scientists really use AI, according to new data",
-      "source": "Google (The Keyword blog)",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "synopsis": "Researchers from Google, Google DeepMind and MIT FutureTech studied over 1 million scientific AI interactions and surveyed more than 1,600 scientists. Nearly 4 in 5 scientists using AI report saving time, an average of 8 hours a week, and say they put most of it back into research. Scientists also report gains in cross-disciplinary insights (74%) and more ambitious goals (69%).",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.width-1300.png",
-      "category": "Science",
-      "emoji": "🔬"
-    },
-    {
-      "title": "UC San Diego Health leads effort to ensure AI provides safe heart failure treatments",
-      "source": "AI Universe Journal",
-      "url": "https://aiuniversejournal.org/issues/2026-12-15/",
-      "synopsis": "UC San Diego Health is leading an effort to make sure AI provides safe treatments for people with heart failure. Putting patient safety first as AI enters cardiology care is a reassuring step for anyone relying on these tools.",
-      "image": "https://aiuniversejournal.org/issues/2026-12-15/og.jpg",
+      "title": "AI accelerates healthcare shift from drug discovery to early diagnosis",
+      "source": "The Nation (Pakistan)",
+      "url": "https://www.nation.com.pk/12-Dec-2026/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis",
+      "synopsis": "Biotech and pharmaceutical leaders say AI is helping healthcare move from speeding up drug discovery to predicting diseases years before symptoms appear. One example is QAI, a tool in Türkiye that scans chest X-rays for suspicious nodules that could point to early-stage lung cancer. Up to 5 million scans have been validated, with 8% to 10% flagged as suspicious.",
+      "image": "https://www.nation.com.pk/digital_images/large/2026-12-12/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis-1797073904-8797.png",
       "category": "Medicine",
-      "emoji": "❤️"
+      "emoji": "🩺"
     }
   ]
 }

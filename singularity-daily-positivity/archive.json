@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "stories": [
+    {
+     "title": "Oregon teen builds AI drought predictor, earns Barron Prize runner-up",
+     "source": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/science/oregon-teen-builds-ai-drought-predictor-earns-barron-prize-runner-up/tldr",
+     "synopsis": "After watching local farms struggle with drought, 16-year-old Andrew Ma taught himself machine learning and built ADAPT, an AI tool that gives small farmers early warnings of dry spells. It predicts drought with up to 93% accuracy, and he worked closely with farmers and Portland State University to shape it. His work earned him a runner-up spot for the 2026 Gloria Barron Prize for Young Heroes, and he is now working toward a 100-unit pilot in drought-prone areas.",
+     "image": null,
+     "category": "Environment",
+     "emoji": "🌾"
+    },
+    {
+     "title": "First major US study of AI chatbots for teachers shows test scores increased in the districts that purchased them",
+     "source": "The Hechinger Report",
+     "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+     "synopsis": "A new study offers the first large-scale evidence that AI tools for teachers are associated with better student learning. Two years after a district adopted a chatbot that helps teachers generate lessons, quizzes and worksheets, math and reading achievement had improved almost 0.07 standard deviations more than in districts without one. Teachers often used the tool to adapt materials for students with different ability levels, including English learners and students with disabilities.",
+     "image": "https://hechingerreport.org/wp-content/uploads/2026/12/proof-ai-teach-tool-scaled.jpg",
+     "category": "Education",
+     "emoji": "🍎"
+    },
+    {
+     "title": "AI accelerates healthcare shift from drug discovery to early diagnosis",
+     "source": "The Nation (Pakistan)",
+     "url": "https://www.nation.com.pk/12-Dec-2026/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis",
+     "synopsis": "Biotech and pharmaceutical leaders say AI is helping healthcare move from speeding up drug discovery to predicting diseases years before symptoms appear. One example is QAI, a tool in Türkiye that scans chest X-rays for suspicious nodules that could point to early-stage lung cancer. Up to 5 million scans have been validated, with 8% to 10% flagged as suspicious.",
+     "image": "https://www.nation.com.pk/digital_images/large/2026-12-12/ai-accelerates-healthcare-shift-drug-discovery-early-diagnosis-1797073904-8797.png",
+     "category": "Medicine",
+     "emoji": "🩺"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "stories": [
     {
