@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "stories": [
+    {
+     "title": "Cornell AI model helps scientists discover four new superconductors",
+     "source": "Fingerlakes1",
+     "url": "https://www.fingerlakes1.com/2026/12/16/cornell-ai-model-helps-scientists-discover-four-new-superconductors/",
+     "synopsis": "A Cornell computer model predicted how cold a platinum, lead and bismuth crystal would need to get before electricity could flow through it without resistance. When Princeton chemists grew and tested the crystal, the prediction was off by just 0.05 degrees. The crystal's unusual atomic arrangement then helped those chemists find three more superconductors.",
+     "image": "https://www.fingerlakes1.com/wp-content/uploads/fl1-social-previews/412043-75c3c440db8a145973f0288d.jpg",
+     "category": "Science",
+     "emoji": "🔬"
+    },
+    {
+     "title": "The Latest Findings in AI and Learning - December 2026",
+     "source": "Filament Games",
+     "url": "https://www.filamentgames.com/blog/the-latest-findings-in-ai-and-learning---december-2026",
+     "synopsis": "A new study gave 80 middle school students a science game with either adaptive AI hints or fixed hints. The students with adaptive generative AI hints outperformed their peers, and the extra help added no cognitive load. It's an encouraging sign that well-designed AI support can help young learners.",
+     "image": "https://cdn.prod.website-files.com/697f8f669ed2d7e02c7bdb43/6a9836bd9e93700a7f5cf529_BlogHeaders-circuits-red.jpg",
+     "category": "Education",
+     "emoji": "🎓"
+    },
+    {
+     "title": "What's Happening in EdTech and AI: December 2026",
+     "source": "SchoolFinder Group",
+     "url": "https://schoolfindergroup.com/2026/12/15/whats-happening-in-edtech-and-ai-december-2026/",
+     "synopsis": "The Canadian AI Safety Institute has published technical guidelines to help organizations deploy autonomous AI agents safely. Researchers from the University of Toronto and the Vector Institute developed them. It's a practical step toward keeping increasingly capable AI tools under control.",
+     "image": "https://schoolfindergroup.com/wp-content/uploads/2026/01/ChatGPT-Image-Jan-16-2026-01_07_39-PM.png",
+     "category": "Safety",
+     "emoji": "🛡️"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "stories": [
     {
