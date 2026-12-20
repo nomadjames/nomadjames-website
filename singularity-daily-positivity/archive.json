@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "stories": [
+    {
+     "title": "AI could spot early signs of Alzheimer's in under a minute (via AI News - Dec 19, 2026)",
+     "source": "Rio Rundown (Substack)",
+     "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and",
+     "synopsis": "Penn State researchers Hui Yang and Kevin Mekulu are developing an AI-powered speech analysis tool for spotting early signs of Alzheimer's disease. Their studies suggest it could do so in under a minute. It's a hopeful step toward catching the condition sooner.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🧠"
+    },
+    {
+     "title": "Science Breakthrough of 2026: How AI Rewrote Mathematics",
+     "source": "Intellicurious",
+     "url": "https://intellicurious.com/2026/12/17/science-magazine-december-17-2026/",
+     "synopsis": "Science magazine's 2026 breakthroughs are led by AI's transformation of mathematics. The issue also celebrates nine runners-up, including a pill that tames the cancer protein RAS and a 1.2-million-year-old ice core. It's a bright look back at a year of discovery.",
+     "image": "https://intellicurious.com/wp-content/uploads/2021/10/science-magazine-covers-e1657294209439.jpg",
+     "category": "Science",
+     "emoji": "🔬"
+    },
+    {
+     "title": "Transforming Computer Science Education for the AI Era",
+     "source": "Carnegie Mellon University News",
+     "url": "https://www.cmu.edu/news/stories/archives/2026/december/transforming-computer-science-education-for-the-ai-era",
+     "synopsis": "Carnegie Mellon's Griffin School of Computer Science has redesigned its introductory courses to build strong fundamentals while responsibly bringing in AI tools. New classes let students experiment freely with AI and then learn to use it responsibly. A pilot program with Microsoft, modeled on the mentoring used to train nursing students, also helps junior programmers learn to direct AI while keeping ownership of quality.",
+     "image": "https://www.cmu.edu/news/sites/default/files/styles/embedded_max/public/2026-12/261209B_Coding_With_AI168.jpg.webp?itok=9IGNBO7a",
+     "category": "Education",
+     "emoji": "🎓"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "stories": [
     {
