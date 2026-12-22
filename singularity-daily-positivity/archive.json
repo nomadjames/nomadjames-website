@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "stories": [
+    {
+     "title": "GPT-Ada helps physicists make progress on decades-old problems",
+     "source": "OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics/",
+     "synopsis": "Physicists are using a new AI model, GPT-Ada, to chip away at problems they have studied for decades. In one preprint, three researchers describe how it helped them build a simpler model of the universe's accelerating expansion than they had seen before. In another, physicist Nathaniel Craig used it to show, as a proof of principle, a way to simulate the full Standard Model over time.",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+     "category": "Science",
+     "emoji": "🔭"
+    },
+    {
+     "title": "AI Solution for Blind People, Hiding in Plain Sight",
+     "source": "Moomoo (PR Newswire)",
+     "url": "https://www.moomoo.com/news/post/1008192242/ai-solution-for-blind-people-hiding-in-plain-sight",
+     "synopsis": "A newly announced solution aims to let people who are blind read, write and handle their email and documents by voice. Tools like this can make everyday communication and paperwork more independent for blind users.",
+     "image": null,
+     "category": "Accessibility",
+     "emoji": "🗣️"
+    },
+    {
+     "title": "Scientists reportedly on the verge of communicating with animals using AI",
+     "source": "SoapCentral",
+     "url": "https://soapcentral.com/entertainment/scientists-reportedly-verge-communicating-animals-using-ai",
+     "synopsis": "Researchers are turning to AI to sort through huge libraries of animal recordings, hoping to understand what creatures are saying to each other. Julie Elie won this year's Coller Dolittle award for mapping 11 core calls in the zebra finch vocabulary. The prize's funder is confident AI will help researchers decode animal communication by 2030.",
+     "image": "https://statico.soapcentral.com/editor/2026/12/57395-17977818290701-1920.jpg",
+     "category": "Environment",
+     "emoji": "🐦"
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "stories": [
     {

@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "stories": [
     {
-      "title": "AI is already saving lives on our roads, rails, and runways",
-      "source": "Independent Women",
-      "url": "https://www.independentwomen.com/2026/11/24/ai-is-already-saving-lives-on-our-roads-rails-and-runways/",
-      "synopsis": "Many cars already use AI to spot an imminent collision and brake before a driver can react. A federal rule requiring the technology on new cars and light trucks by 2029 is projected to save at least 360 lives and prevent at least 24,000 injuries every year. The piece also points to AI-timed traffic signals, now in use at 2,500 intersections in North Carolina, and a Boston pilot that cut stop-and-go traffic by more than half at two intersections.",
-      "image": null,
-      "category": "Safety",
-      "emoji": "🚗"
-    },
-    {
-      "title": "AI Model Aims to Decode Ocean's Marine Snow",
-      "source": "Wisevoter",
-      "url": "https://wisevoter.com/world/us/2026/12/05/ai-model-decode-ocean-marine-snow",
-      "synopsis": "Researchers at the University of Rhode Island and the University of Maine are training an AI model to read marine snow, the sinking particles near the ocean's surface. The work is backed by a $700,000 National Science Foundation award starting in January. Marine snow carries carbon, nutrients and microplastics, so understanding it could help scientists predict nutrient changes and find waters that can support vulnerable fish species.",
-      "image": null,
-      "category": "Environment",
-      "emoji": "🌊"
-    },
-    {
-      "title": "Google announces new 2026 AI research breakthroughs",
-      "source": "Hitechub",
-      "url": "https://hitechub.com/google-announces-new-2026-ai-research-breakthroughs/",
-      "synopsis": "Google's research AI is acting more and more like a helpful lab partner that generates, tests and refines ideas. Its Antigravity workbench was adapted for chemistry, structural biology and scientific literature, while a system called Cogentic used several Gemini agents to discover and formalize mathematical proofs. A pilot also gave more than 10,000 academic and nonprofit researchers in over 100 countries access to Antigravity's highest usage tier.",
-      "image": "https://hitechub.com/wp-content/uploads/2026/12/Google-announces-new-2026-AI-research-breakthroughs.png?type=original",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "synopsis": "Physicists are using a new AI model, GPT-Ada, to chip away at problems they have studied for decades. In one preprint, three researchers describe how it helped them build a simpler model of the universe's accelerating expansion than they had seen before. In another, physicist Nathaniel Craig used it to show, as a proof of principle, a way to simulate the full Standard Model over time.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
       "category": "Science",
-      "emoji": "🔬"
+      "emoji": "🔭"
+    },
+    {
+      "title": "AI Solution for Blind People, Hiding in Plain Sight",
+      "source": "Moomoo (PR Newswire)",
+      "url": "https://www.moomoo.com/news/post/1008192242/ai-solution-for-blind-people-hiding-in-plain-sight",
+      "synopsis": "A newly announced solution aims to let people who are blind read, write and handle their email and documents by voice. Tools like this can make everyday communication and paperwork more independent for blind users.",
+      "image": null,
+      "category": "Accessibility",
+      "emoji": "🗣️"
+    },
+    {
+      "title": "Scientists reportedly on the verge of communicating with animals using AI",
+      "source": "SoapCentral",
+      "url": "https://soapcentral.com/entertainment/scientists-reportedly-verge-communicating-animals-using-ai",
+      "synopsis": "Researchers are turning to AI to sort through huge libraries of animal recordings, hoping to understand what creatures are saying to each other. Julie Elie won this year's Coller Dolittle award for mapping 11 core calls in the zebra finch vocabulary. The prize's funder is confident AI will help researchers decode animal communication by 2030.",
+      "image": "https://statico.soapcentral.com/editor/2026/12/57395-17977818290701-1920.jpg",
+      "category": "Environment",
+      "emoji": "🐦"
     }
   ]
 }
