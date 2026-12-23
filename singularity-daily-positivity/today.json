@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stories": [
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "synopsis": "Physicists are using a new AI model, GPT-Ada, to chip away at problems they have studied for decades. In one preprint, three researchers describe how it helped them build a simpler model of the universe's accelerating expansion than they had seen before. In another, physicist Nathaniel Craig used it to show, as a proof of principle, a way to simulate the full Standard Model over time.",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
-      "category": "Science",
-      "emoji": "🔭"
-    },
-    {
-      "title": "AI Solution for Blind People, Hiding in Plain Sight",
-      "source": "Moomoo (PR Newswire)",
-      "url": "https://www.moomoo.com/news/post/1008192242/ai-solution-for-blind-people-hiding-in-plain-sight",
-      "synopsis": "A newly announced solution aims to let people who are blind read, write and handle their email and documents by voice. Tools like this can make everyday communication and paperwork more independent for blind users.",
-      "image": null,
-      "category": "Accessibility",
-      "emoji": "🗣️"
-    },
-    {
-      "title": "Scientists reportedly on the verge of communicating with animals using AI",
-      "source": "SoapCentral",
-      "url": "https://soapcentral.com/entertainment/scientists-reportedly-verge-communicating-animals-using-ai",
-      "synopsis": "Researchers are turning to AI to sort through huge libraries of animal recordings, hoping to understand what creatures are saying to each other. Julie Elie won this year's Coller Dolittle award for mapping 11 core calls in the zebra finch vocabulary. The prize's funder is confident AI will help researchers decode animal communication by 2030.",
-      "image": "https://statico.soapcentral.com/editor/2026/12/57395-17977818290701-1920.jpg",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "synopsis": "MIT engineers have used AI to help the machines that make green hydrogen last longer. Their approach adjusts how electrolyzers run in real time, and after 200 hours it cut the average increase in cell voltage by about 60 percent while hydrogen production stayed comparable. It's a software-only change with no hardware changes, a hopeful step toward cleaner fuel for sectors like transportation, steelmaking and fertilizer.",
+      "image": "https://news.mit.edu/sites/default/files/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg",
       "category": "Environment",
-      "emoji": "🐦"
+      "emoji": "🌱"
+    },
+    {
+      "title": "The biggest medical breakthroughs of 2026, according to UCLA Health experts",
+      "source": "UCLA Health",
+      "url": "https://www.uclahealth.org/news/release/biggest-medical-breakthroughs-2026-according-ucla-health",
+      "synopsis": "UCLA Health experts looked back at 2026's biggest medical advances, and AI made the list. They point to the new ability to \"chat\" with electronic health records, for physicians and patients alike. That helps people see the story their health data tells, such as how a person's health has trended over time and which moments were true turning points.",
+      "image": "https://www.uclahealth.org/sites/default/files/styles/landscape_16x9_030000_1200x675/public/images/6c/medical-breakthroughs-2.jpg?f=8f8d4108&itok=u80IF9PL",
+      "category": "Medicine",
+      "emoji": "🩺"
+    },
+    {
+      "title": "Accessibility & Inclusion Agentic AI News - Week Ending 2026-12-22 (Detailed)",
+      "source": "AI Agent Store",
+      "url": "https://aiagentstore.ai/ai-agent-news/topic/accessibility-inclusion/2026-12-22/detailed",
+      "synopsis": "A new Internet-Draft published December 18 asks that AI agents be designed with everyone in mind. It proposes status announcements while an agent is working, so a screen-reader user isn't left wondering if it has stalled. It also calls for explicit confirmation before destructive actions and a way to request equivalent nonvisual output, and it says accessibility options shouldn't require anyone to disclose a disability.",
+      "image": "https://aiagentstore.ai/explore-ai-agents.jpg",
+      "category": "Accessibility",
+      "emoji": "♿"
     }
   ]
 }
