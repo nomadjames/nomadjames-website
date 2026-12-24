@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "stories": [
+    {
+     "title": "Researchers develop AI tool to help doctors personalize treatment plans",
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-ai-tool-doctors-personalize-treatment.html",
+     "synopsis": "A new AI tool called DreAMS looks at patients with similar health histories but lower risk, and uses them as realistic role models for setting treatment goals. In a proof-of-concept analysis, meeting those targets lowered projected 10-year cardiovascular risk below 20% for over 60% of high-risk patients. It offers doctors several options rather than prescribing one, so patients and doctors can choose practical goals together.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "❤️"
+    },
+    {
+     "title": "Pioneering AI-powered wildfire detection system set up in Kuala Baram",
+     "source": "Sarawak Tribune",
+     "url": "https://www.sarawaktribune.com/pioneering-ai-powered-wildfire-detection-system-set-up-in-kuala-baram/",
+     "synopsis": "The Forest Department Sarawak has set up a Forest Sentinel system that uses artificial intelligence and satellite technology to spot wildfires early. It's already running in Kuala Baram, an area known for fires and haze. It will roll out to other hotspots in stages, helping crews respond faster and protect forests and peatland.",
+     "image": "https://www.sarawaktribune.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-11.50.13.jpeg",
+     "category": "Environment",
+     "emoji": "🌳"
+    },
+    {
+     "title": "State Forestry Division expanding AI-enabled wildfire detection cameras around the state",
+     "source": "Yahoo News (KRQE)",
+     "url": "https://www.yahoo.com/news/science/articles/state-forestry-division-expanding-ai-040000107.html",
+     "synopsis": "New Mexico is adding to its AI-enabled 360-degree cameras that scan for smoke from mountaintops and cell towers. The AI learns to tell wildfire smoke from dust devils, clouds and water vapor, and officials say it is getting better at it. The next round should be running by April, bringing the total from 10 devices to 21 before the next fire season.",
+     "image": "https://s.yimg.com/lo/mysterio/api/4b0e22b93e4b44f2f760d39b91e16d292f14931e37241ae5e525fcd342b711f7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkrqe_albuquerque_articles_976%2Fbf6cbd5f56a5c5eb0f77a767d0ea0aa2.jpg_up.jpg",
+     "category": "Safety",
+     "emoji": "🔥"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "stories": [
     {
