@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "stories": [
+    {
+     "title": "AI robot sparks unexpected friendships among elderly in rural South Korea",
+     "source": "The Daily Star",
+     "url": "https://www.thedailystar.net/news/technology/news/ai-robot-sparks-unexpected-friendships-among-elderly-rural-south-korea-4369316",
+     "synopsis": "In Dangjin, South Korea, 82-year-old Kim Yeon Ju lives alone, and her doll-shaped AI companion robot, Hyodol, has become what she calls an invaluable being in her life. The robot has also brought an unexpected gift: friendships with neighbors she barely knew, through a small self-help group of four women who meet regularly around their robots. A local welfare center that owns 25 of the caregiving robots is helping bring older neighbors together.",
+     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Companion_AI_SouthKorea_Kyodo.PNG",
+     "category": "Everyday life",
+     "emoji": "🧸"
+    },
+    {
+     "title": "From cancer to the cosmos, 11 ways AI changed science in 2026",
+     "source": "Invezz",
+     "url": "https://invezz.com/news/2026/12/24/from-cancer-to-the-cosmos-11-ways-ai-changed-science-in-2026/",
+     "synopsis": "This year-end roundup celebrates how AI helped researchers see what had been hidden. Machine learning sifted through about six million chemical compounds to find two promising antibiotics, and AI helped validate 118 planets beyond our solar system, 31 of which had previously escaped detection. Researchers also used the BirdNET AI system to show that a bird in the Amazon was really five species, two of them new to science.",
+     "image": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/7-6.png",
+     "category": "Science",
+     "emoji": "🔭"
+    },
+    {
+     "title": "Google.org launches AI initiative with disabled people helping decide what gets built",
+     "source": "EdTech Innovation Hub",
+     "url": "https://www.edtechinnovationhub.com/news/googleorg-launches-ai-initiative-with-disabled-people-helping-decide-what-gets-built",
+     "synopsis": "Google.org's new AI Collaborative: Accessibility puts people with disabilities in a real role in choosing which assistive tools get built. It brings together disability organizations, researchers, developers and funders to improve how people communicate, find information and use digital services. The group will work on tools for speech, sign language and digital access.",
+     "image": null,
+     "category": "Accessibility",
+     "emoji": "🤝"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "stories": [
     {
