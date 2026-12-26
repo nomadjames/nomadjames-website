@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "stories": [
+    {
+     "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
+     "synopsis": "Babylonian scribes spent centuries recording what they saw in the night sky, and AI is now helping us read their notes. A language model pulls out the observations, and a statistical model checks them against modern astronomical calculations. The check estimated the length of the cubit the scribes used and the timing of their nighttime observations. It also flagged known calendar conversion errors and a software issue. The team's goal is an open-source database that other researchers can build on.",
+     "image": null,
+     "category": "Science",
+     "emoji": "🔭"
+    },
+    {
+     "title": "Toss Securities Opens AI Guide to Improve Accessibility for Blind Users",
+     "source": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/market/2026/12/22/toss-securities-opens-ai-guide-to-improve-accessibility-for",
+     "synopsis": "Toss Securities has shared a free, open-source guide on GitHub to help developers make financial apps easier for blind users. It was built together with blind customers, and AI agents help find and fix accessibility problems. That means even developers with little experience can build with accessibility in mind from the start. Working with blind customers since March, the company has fixed 115 accessibility problems this year.",
+     "image": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.df514fd1d26343e9b58d721d77338c95_P1.png",
+     "category": "Accessibility",
+     "emoji": "🦯"
+    },
+    {
+     "title": "Using AI to shrink the molecules behind modern medicine",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-molecules-modern-medicine.html",
+     "synopsis": "Researchers are using AI to make molecular designs smaller. Their tool, called pCoMole, was tested in the lab by shrinking green fluorescent protein. The team sees this as a first step toward smaller versions of therapeutic molecules, like those behind gene-editing therapies and GLP-1 drugs.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "💊"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "stories": [
     {
