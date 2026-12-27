@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "stories": [
     {
-      "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html",
-      "synopsis": "Babylonian scribes spent centuries recording what they saw in the night sky, and AI is now helping us read their notes. A language model pulls out the observations, and a statistical model checks them against modern astronomical calculations. The check estimated the length of the cubit the scribes used and the timing of their nighttime observations. It also flagged known calendar conversion errors and a software issue. The team's goal is an open-source database that other researchers can build on.",
+      "title": "When Artificial Intelligence Becomes Your Eyes. AI WITHOUT BARRIERS — Part I",
+      "source": "AI Solutions Magazine",
+      "url": "https://www.aisolutionsmag.com/when-artificial-intelligence-becomes-your-eye-ai-without-barriers-part-i/",
+      "synopsis": "A smartphone with a camera, a speaker and an AI app can now turn visual information into spoken descriptions for people who are blind or have low vision. The piece looks at free tools like Be My Eyes and Microsoft's Seeing AI, which can help with everyday things like reading restaurant menus or interpreting family photographs. AI can't restore eyesight, the article says, but its greatest promise may be personal independence.",
+      "image": "https://www.aisolutionsmag.com/wp-content/uploads/2026/12/ciega3456.jpg",
+      "category": "Accessibility",
+      "emoji": "👁️"
+    },
+    {
+      "title": "4 AI-Driven Materials Science Discoveries in 2026",
+      "source": "The Neuron",
+      "url": "https://www.theneuron.ai/news/ai-is-starting-to-invent-materials-that-have-never-existed/",
+      "synopsis": "This roundup looks at lab-tested discoveries where AI played a real part in finding new materials. A partially autonomous lab identified six new metal alloys within weeks, and AI helped screen 100,000 potential battery molecules in a day. A team of AI agents also helped create four new porous materials, a sign of how quickly materials research is moving.",
       "image": null,
       "category": "Science",
-      "emoji": "🔭"
+      "emoji": "🔬"
     },
     {
-      "title": "Toss Securities Opens AI Guide to Improve Accessibility for Blind Users",
-      "source": "Seoul Economic Daily",
-      "url": "https://en.sedaily.com/market/2026/12/22/toss-securities-opens-ai-guide-to-improve-accessibility-for",
-      "synopsis": "Toss Securities has shared a free, open-source guide on GitHub to help developers make financial apps easier for blind users. It was built together with blind customers, and AI agents help find and fix accessibility problems. That means even developers with little experience can build with accessibility in mind from the start. Working with blind customers since March, the company has fixed 115 accessibility problems this year.",
-      "image": "https://wimg.sedaily.com/news/cms/2026/12/22/news-p.v1.20261222.df514fd1d26343e9b58d721d77338c95_P1.png",
-      "category": "Accessibility",
-      "emoji": "🦯"
-    },
-    {
-      "title": "Using AI to shrink the molecules behind modern medicine",
-      "source": "Phys.org",
-      "url": "https://phys.org/news/2026-12-ai-molecules-modern-medicine.html",
-      "synopsis": "Researchers are using AI to make molecular designs smaller. Their tool, called pCoMole, was tested in the lab by shrinking green fluorescent protein. The team sees this as a first step toward smaller versions of therapeutic molecules, like those behind gene-editing therapies and GLP-1 drugs.",
-      "image": null,
-      "category": "Medicine",
-      "emoji": "💊"
+      "title": "U.Va. to offer new AI tools in spring semester, students and faculty share their approval",
+      "source": "The Cavalier Daily",
+      "url": "https://www.cavalierdaily.com/article/2026/12/uva-to-offer-new-ai-tools-in-spring-semester-students-and-faculty-share-their-approval",
+      "synopsis": "Starting Jan. 5, University of Virginia students and staff will have access to ChatGPT Edu, with specialized tools available to select groups. The university says the subscriptions are meant to give all students equitable access regardless of their ability to pay. Students and faculty quoted in the article say they approve, and the university is offering resources to help people learn to use the tools.",
+      "image": "https://snworksceo.imgix.net/cav/f5ebd25d-5752-4bb9-a61b-e02f80ba9fcd.sized-1000x1000.png?w=800&h=600",
+      "category": "Education",
+      "emoji": "🎓"
     }
   ]
 }
