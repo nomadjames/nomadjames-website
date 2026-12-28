@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "stories": [
+    {
+     "title": "AI News - Dec 27, 2026 - AI Safety and Trust Gaps",
+     "source": "Rio Rundown (Substack)",
+     "url": "https://riorundown.substack.com/p/ai-news-dec-27-2026-ai-safety-and",
+     "synopsis": "Researchers at Cairo University's Kasr Al-Ainy Faculty of Medicine have built an AI model that predicts treatment outcomes for lumbar degenerative spine disease, and they report 94.13% accuracy. It analyzed 353 clinical variables across seven treatment methods, using data from 759 patients. It's a hopeful step toward helping patients and doctors choose the treatment most likely to work.",
+     "image": null,
+     "category": "Medicine",
+     "emoji": "🩺"
+    },
+    {
+     "title": "Digital Technology Helps Farmers in Nepal",
+     "source": "The Borgen Project",
+     "url": "https://borgenproject.org/farmers-in-nepal-2",
+     "synopsis": "In Nepal, farmers are getting practical help from digital tools, including the Tele Plant Doctor app, which uses artificial intelligence to identify crop pests and diseases and recommend ways to manage them. One farmer in Madhesh Province says he uploaded a photo of his sick paddy and had a diagnosis and treatment plan within minutes. He also says the app helped him avoid overusing or underusing pesticides, which can harm the wider environment.",
+     "image": null,
+     "category": "Environment",
+     "emoji": "🌾"
+    },
+    {
+     "title": "It wasn't all AI slop and chatbot controversy — here are 5 ways AI actually made a difference in 2026",
+     "source": "TechRadar",
+     "url": "https://techradar.com/ai-platforms-assistants/it-wasnt-all-ai-slop-and-chatbot-controversy-here-are-5-ways-ai-actually-made-a-difference-in-2026",
+     "synopsis": "TechRadar's year-end look at AI's bright spots highlights tools that help people with disabilities keep their independence. Google's Guided Vision in Gemini Live, built with blind and low-vision users, describes aloud whatever a phone camera points at. OpenAI's new Skydive lets eligible ChatGPT subscribers operate Mac apps with conversational voice commands, which TechRadar calls intriguing for people with limited mobility.",
+     "image": "https://cdn.mos.cms.futurecdn.net/8PUxwC4hX4bc3YwLSGjQcY-1920-80.jpg",
+     "category": "Accessibility",
+     "emoji": "♿"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "stories": [
     {
