@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "stories": [
+    {
+     "title": "Bill and Fred's excellent app adventure: 77-year-old uses AI to connect his senior living community",
+     "source": "GeekWire",
+     "url": "https://www.geekwire.com/2026/bill-and-freds-excellent-app-adventure-77-year-old-uses-ai-to-connect-his-senior-living-community/",
+     "synopsis": "Bill Wrenn, a retired software founder, was tired of dropping comment slips into a box at his new Bellevue senior living community, so at 77 he used AI to build an app. More than 110 residents now use it to check restaurant menus, look up neighbors, see the activity calendar and play a \"Who's Who\" game that helps everyone learn each other's names. It's a lovely example of AI helping neighbors get to know one another.",
+     "image": "https://cdn.geekwire.com/wp-content/uploads/2026/12/Bill-and-Fred-combo.jpg",
+     "category": "Everyday life",
+     "emoji": "🏡"
+    },
+    {
+     "title": "AI may have solved one of math's greatest mysteries, but no human understands the proof",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+     "synopsis": "Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, one of mathematics' most famous unsolved problems, which has stood for more than 165 years. The proof is published as more than 17 million lines of code, so it is still a claim awaiting checking. It is an exciting sign of how AI is becoming a partner in humanity's oldest intellectual adventures.",
+     "image": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+     "category": "Science",
+     "emoji": "🔭"
+    },
+    {
+     "title": "Meet The Accessibility 200—And Their AI Tools",
+     "source": "Forbes",
+     "url": "https://www.forbes.com/sites/hnewman/2026/05/19/meet-the-accessibility-200-and-their-ai-tools/",
+     "synopsis": "Steffy McQuiggin, who is deaf-blind, carries on a conversation using Tatum Robotics' AI-powered Tatum1. The device turns written and spoken words into sign language that deaf-blind people can feel with their hands. It's a heartening look at technology opening up conversation for people who have often been left out of it.",
+     "image": null,
+     "category": "Accessibility",
+     "emoji": "🤟"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "stories": [
     {
