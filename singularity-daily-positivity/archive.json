@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "stories": [
+    {
+     "title": "Three AIs Trapped in a Time Loop on a Sinking Ship",
+     "source": "EE Journal",
+     "url": "https://www.eejournal.com/article/three-ais-trapped-in-a-time-loop-on-a-sinking-ship/",
+     "synopsis": "In a fun simulation of a historic steamship sinking, three AI systems each got ten tries to save as many people as they could. Even on their first outings, all three saved significantly more lives than the real-world response did. Claude and Gemini each saved 1,744 people and ChatGPT saved 1,685, and the experiment hints at how rehearsing different choices could help planners think through emergencies.",
+     "image": "https://www.eejournal.com/wp-content/uploads/2026/12/max-0540-image-for-home-page-ai-on-sinking-ship.jpg",
+     "category": "Safety",
+     "emoji": "🛟"
+    },
+    {
+     "title": "AI for Equity",
+     "source": "Gates Foundation",
+     "url": "https://www.gatesfoundation.org/our-work/progress/ai-for-good",
+     "synopsis": "This overview shows how AI is being put to work for people who need it most. One highlight is AIM for Scale, which is helping India deliver AI-powered forecasts to 38 million farmers so they can plant and manage crops with more confidence. The page also describes AI that could ease paperwork so health workers can reach more patients, and give students personalized support while teachers spend more time helping them learn.",
+     "image": "https://www.gatesfoundation.org/wp-content/uploads/2023/05/Hero_Ideas_Mark-AI-Principles_GettyImages-539454508_05212023_1600x1000.jpg",
+     "category": "Everyday life",
+     "emoji": "🌾"
+    },
+    {
+     "title": "2026's Best Artificial Intelligence Tools & Resources For Teachers & Students – Part Two",
+     "source": "Larry Ferlazzo's blog (Edublogs)",
+     "url": "https://larryferlazzo.edublogs.org/2026/12/28/2026s-best-artificial-intelligence-tools-resources-for-teachers-students-part-two/",
+     "synopsis": "Teacher and author Larry Ferlazzo rounds up his picks for the best AI education tools and resources from the past six months. The list includes interactive tools for beginning English language learners, such as a phonics and reading tool, a conversation simulator, a pronunciation practice studio and a tool parents can use with their kids. It's a handy, practical look at how AI can support students who are learning a new language.",
+     "image": "https://larryferlazzo.edublogs.org/files/2026/11/2026s-best-artificial-intelligence-tools-resources-for.jpg",
+     "category": "Education",
+     "emoji": "📚"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "stories": [
     {
