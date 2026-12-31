@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stories": [
     {
-      "title": "Three AIs Trapped in a Time Loop on a Sinking Ship",
-      "source": "EE Journal",
-      "url": "https://www.eejournal.com/article/three-ais-trapped-in-a-time-loop-on-a-sinking-ship/",
-      "synopsis": "In a fun simulation of a historic steamship sinking, three AI systems each got ten tries to save as many people as they could. Even on their first outings, all three saved significantly more lives than the real-world response did. Claude and Gemini each saved 1,744 people and ChatGPT saved 1,685, and the experiment hints at how rehearsing different choices could help planners think through emergencies.",
-      "image": "https://www.eejournal.com/wp-content/uploads/2026/12/max-0540-image-for-home-page-ai-on-sinking-ship.jpg",
-      "category": "Safety",
-      "emoji": "🛟"
+      "title": "Oxford Scientists Develop AI Tool Using 19,000 Patient Scans to Detect Hidden Heart Attack Risk Years Early",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/oxford-ai-detects-hidden-heart-inflammation-1841819",
+      "synopsis": "Oxford researchers have built an AI tool that can spot hidden inflammation in the heart's arteries years before it might lead to a heart attack. It works on existing low-radiation CT scans, so patients need no extra radiation, scanning time or contrast dye injections. The study analysed routine scans from more than 19,000 patients who were followed for about seven years.",
+      "image": "https://d.ibtimes.co.uk/en/full/1853465/heart-problems-healthy-man.jpg",
+      "category": "Medicine",
+      "emoji": "❤️"
     },
     {
-      "title": "AI for Equity",
-      "source": "Gates Foundation",
-      "url": "https://www.gatesfoundation.org/our-work/progress/ai-for-good",
-      "synopsis": "This overview shows how AI is being put to work for people who need it most. One highlight is AIM for Scale, which is helping India deliver AI-powered forecasts to 38 million farmers so they can plant and manage crops with more confidence. The page also describes AI that could ease paperwork so health workers can reach more patients, and give students personalized support while teachers spend more time helping them learn.",
-      "image": "https://www.gatesfoundation.org/wp-content/uploads/2023/05/Hero_Ideas_Mark-AI-Principles_GettyImages-539454508_05212023_1600x1000.jpg",
-      "category": "Everyday life",
-      "emoji": "🌾"
-    },
-    {
-      "title": "2026's Best Artificial Intelligence Tools & Resources For Teachers & Students – Part Two",
-      "source": "Larry Ferlazzo's blog (Edublogs)",
-      "url": "https://larryferlazzo.edublogs.org/2026/12/28/2026s-best-artificial-intelligence-tools-resources-for-teachers-students-part-two/",
-      "synopsis": "Teacher and author Larry Ferlazzo rounds up his picks for the best AI education tools and resources from the past six months. The list includes interactive tools for beginning English language learners, such as a phonics and reading tool, a conversation simulator, a pronunciation practice studio and a tool parents can use with their kids. It's a handy, practical look at how AI can support students who are learning a new language.",
-      "image": "https://larryferlazzo.edublogs.org/files/2026/11/2026s-best-artificial-intelligence-tools-resources-for.jpg",
+      "title": "Q&A: Researchers build AI tutor to help physics students study",
+      "source": "Phys.org",
+      "url": "https://phys.org/news/2026-12-qa-ai-physics-students.html",
+      "synopsis": "A Penn State team is building an AI tutor called QUANTA that is designed to support students' own learning rather than simply hand over answers. It is being piloted as an optional resource in three physics courses, from introductory to graduate level. The researchers are now refining it and working on scaling it up for more students.",
+      "image": null,
       "category": "Education",
-      "emoji": "📚"
+      "emoji": "🎓"
+    },
+    {
+      "title": "Can AI help us protect nature while supporting local communities?",
+      "source": "Royal Botanic Gardens, Kew",
+      "url": "https://www.kew.org/science/read-and-watch/AI-protecting-nature",
+      "synopsis": "Kew's Professor Alexandre Antonelli describes an AI-based conservation planning tool called CAPTAIN. It combines biodiversity data with feedback from local communities to refine which places get protected. His team is already exploring how to use the approach in Brazil's Atlantic Forest, where they hope to create a biological corridor linking two major protected areas in Rio de Janeiro state, covering about 200,000 hectares.",
+      "image": null,
+      "category": "Environment",
+      "emoji": "🌳"
     }
   ]
 }

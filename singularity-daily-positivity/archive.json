@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "stories": [
+    {
+     "title": "Oxford Scientists Develop AI Tool Using 19,000 Patient Scans to Detect Hidden Heart Attack Risk Years Early",
+     "source": "IBTimes UK",
+     "url": "https://www.ibtimes.co.uk/oxford-ai-detects-hidden-heart-inflammation-1841819",
+     "synopsis": "Oxford researchers have built an AI tool that can spot hidden inflammation in the heart's arteries years before it might lead to a heart attack. It works on existing low-radiation CT scans, so patients need no extra radiation, scanning time or contrast dye injections. The study analysed routine scans from more than 19,000 patients who were followed for about seven years.",
+     "image": "https://d.ibtimes.co.uk/en/full/1853465/heart-problems-healthy-man.jpg",
+     "category": "Medicine",
+     "emoji": "❤️"
+    },
+    {
+     "title": "Q&A: Researchers build AI tutor to help physics students study",
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-qa-ai-physics-students.html",
+     "synopsis": "A Penn State team is building an AI tutor called QUANTA that is designed to support students' own learning rather than simply hand over answers. It is being piloted as an optional resource in three physics courses, from introductory to graduate level. The researchers are now refining it and working on scaling it up for more students.",
+     "image": null,
+     "category": "Education",
+     "emoji": "🎓"
+    },
+    {
+     "title": "Can AI help us protect nature while supporting local communities?",
+     "source": "Royal Botanic Gardens, Kew",
+     "url": "https://www.kew.org/science/read-and-watch/AI-protecting-nature",
+     "synopsis": "Kew's Professor Alexandre Antonelli describes an AI-based conservation planning tool called CAPTAIN. It combines biodiversity data with feedback from local communities to refine which places get protected. His team is already exploring how to use the approach in Brazil's Atlantic Forest, where they hope to create a biological corridor linking two major protected areas in Rio de Janeiro state, covering about 200,000 hectares.",
+     "image": null,
+     "category": "Environment",
+     "emoji": "🌳"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "stories": [
     {
