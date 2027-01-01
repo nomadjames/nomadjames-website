@@ -1,6 +1,38 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "stories": [
+    {
+     "title": "Accelerating scientific discovery with Co-Scientist",
+     "source": "Nature",
+     "url": "https://www.nature.com/articles/s41586-026-10644-y",
+     "synopsis": "Researchers describe Co-Scientist, an AI system built to help scientists discover new knowledge. Its AI-generated hypotheses were checked with new experiments in three areas of biomedicine: drug repurposing, finding new drug targets, and antimicrobial resistance. The authors call it a preliminary step, but it points toward scientists and AI working together.",
+     "image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10644-y/MediaObjects/41586_2026_10644_Fig1_HTML.png",
+     "category": "Science",
+     "emoji": "🔬"
+    },
+    {
+     "title": "The AI Tools Actually Changing Life with Disability in 2026",
+     "source": "Living Unlimited",
+     "url": "https://livingunlimited.ca/ai-tools-changing-life-with-disability-2026/",
+     "synopsis": "This guide shows how everyday AI tools are opening doors for people with disabilities. Microsoft's Seeing AI is free on iOS and Android. Be My Eyes added an AI image-description feature alongside its human volunteers, so help is always available. Real-time captioning is also helping Deaf and hard-of-hearing people in job interviews, medical appointments and lectures where other captioning wasn't available.",
+     "image": "https://livingunlimited.ca/wp-content/uploads/2026/08/card-the-ai-tools-actually-changing-life-with-disability-in-2026-73.png",
+     "category": "Accessibility",
+     "emoji": "👁️"
+    },
+    {
+     "title": "Artificial Intelligence Is Already Saving the Environment. Here's How.",
+     "source": "Townhall",
+     "url": "https://townhall.com/columnists/sydney-rodman/2026/10/24/artificial-intelligence-is-already-saving-the-environment-heres-how-n2685228",
+     "synopsis": "This column highlights AI helping to protect water, wildlife and biodiversity. The World Wildlife Fund used AI to detect 50,000 tons of ghost fishing nets that harm marine life. With that satellite knowledge, cleanup groups know exactly where to remove them. The author also points to farmers using AI to save water.",
+     "image": "https://media.townhall.com/cdn/hodl/2018/234/8cc276cb-4bbd-42c0-8ad8-8c0b0e702668-1200x630.jpg",
+     "category": "Environment",
+     "emoji": "🐢"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "stories": [
     {
