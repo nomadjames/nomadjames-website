@@ -1,32 +1,32 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
-      "title": "Accelerating scientific discovery with Co-Scientist",
-      "source": "Nature",
-      "url": "https://www.nature.com/articles/s41586-026-10644-y",
-      "synopsis": "Researchers describe Co-Scientist, an AI system built to help scientists discover new knowledge. Its AI-generated hypotheses were checked with new experiments in three areas of biomedicine: drug repurposing, finding new drug targets, and antimicrobial resistance. The authors call it a preliminary step, but it points toward scientists and AI working together.",
-      "image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41586-026-10644-y/MediaObjects/41586_2026_10644_Fig1_HTML.png",
+      "title": "AI is changing health care: Here's how one company is speeding up discoveries",
+      "source": "The National",
+      "url": "https://www.thenationalnews.com/news/us/2027/01/01/ai-is-changing-health-care-heres-how-one-company-is-speeding-up-discoveries/",
+      "synopsis": "From apps that give doctors more time with their patients to tools that simulate how a human cell responds to drugs, AI is being put to work to improve medical care. The article says tools like Google DeepMind's AlphaFold are helping researchers design medicines faster, and that the US FDA is open to AI-based solutions. It also reminds readers that turning big promises into real cures still takes work.",
+      "image": "https://www.thenationalnews.com/resizer/v2/5ZKMERB6CBHTLLRVKYFN3IRXQA.jpg?auth=38abd935fbd0bc9163b3da599a68df0e0b6345ac9896dfbcad61603e18b9efe9&smart=true&width=1200&height=630",
+      "category": "Medicine",
+      "emoji": "💊"
+    },
+    {
+      "title": "Your Daily Science Bites for January 1, 2027",
+      "source": "Dr. Laurie Marbas's Daily Science Bites (Substack)",
+      "url": "https://drlauriemarbas.substack.com/p/your-daily-science-bites-for-january",
+      "synopsis": "In a randomized study, 125 doctors training in internal medicine studied the same cases, and half of them got hints and feedback from an AI tutor. Eight weeks later, the AI-tutor group scored about five points higher on a 100-point test. The digest notes the study didn't show whether patients did any better, but it's an encouraging sign for helping future doctors learn.",
+      "image": null,
+      "category": "Education",
+      "emoji": "🎓"
+    },
+    {
+      "title": "Honest Errors or Fraud? AI Audits of Scientific Papers Raise Host of Questions",
+      "source": "AI Toolly",
+      "url": "https://aitoolly.com/ai-news/2027-01-01",
+      "synopsis": "AI-driven audits that scan millions of scientific papers are helping spot patterns that look like numerical anomalies and duplicated images. They have flagged hundreds of studies for a closer look, which could help keep science trustworthy. Experts stress that a flag isn't proof of wrongdoing, so people still make the final call.",
+      "image": "https://aitoolly.com/opengraph-image.jpg",
       "category": "Science",
       "emoji": "🔬"
-    },
-    {
-      "title": "The AI Tools Actually Changing Life with Disability in 2026",
-      "source": "Living Unlimited",
-      "url": "https://livingunlimited.ca/ai-tools-changing-life-with-disability-2026/",
-      "synopsis": "This guide shows how everyday AI tools are opening doors for people with disabilities. Microsoft's Seeing AI is free on iOS and Android. Be My Eyes added an AI image-description feature alongside its human volunteers, so help is always available. Real-time captioning is also helping Deaf and hard-of-hearing people in job interviews, medical appointments and lectures where other captioning wasn't available.",
-      "image": "https://livingunlimited.ca/wp-content/uploads/2026/08/card-the-ai-tools-actually-changing-life-with-disability-in-2026-73.png",
-      "category": "Accessibility",
-      "emoji": "👁️"
-    },
-    {
-      "title": "Artificial Intelligence Is Already Saving the Environment. Here's How.",
-      "source": "Townhall",
-      "url": "https://townhall.com/columnists/sydney-rodman/2026/10/24/artificial-intelligence-is-already-saving-the-environment-heres-how-n2685228",
-      "synopsis": "This column highlights AI helping to protect water, wildlife and biodiversity. The World Wildlife Fund used AI to detect 50,000 tons of ghost fishing nets that harm marine life. With that satellite knowledge, cleanup groups know exactly where to remove them. The author also points to farmers using AI to save water.",
-      "image": "https://media.townhall.com/cdn/hodl/2018/234/8cc276cb-4bbd-42c0-8ad8-8c0b0e702668-1200x630.jpg",
-      "category": "Environment",
-      "emoji": "🐢"
     }
   ]
 }
